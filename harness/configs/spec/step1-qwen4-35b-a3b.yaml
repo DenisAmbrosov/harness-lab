@@ -1,0 +1,21 @@
+# Qwen4 35B A3B, pinned to Alibaba, no fallbacks. Prices: harness/MODELS.md
+step: step1_naive
+model:
+  id: qwen/qwen4-35b-a3b
+  provider_order: [alibaba]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 32768  # per reply; output limits in harness/MODELS.md
+caps:
+  max_spend_usd: 3.00
+  max_turns: 400
+  max_wall_minutes: 120
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs

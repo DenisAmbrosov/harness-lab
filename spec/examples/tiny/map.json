@@ -1,0 +1,24 @@
+{
+  "rows": 8,
+  "cols": 8,
+  "tiles": [
+    "........",
+    ".HH.P.F.",
+    "########",
+    ".H.S.#..",
+    "....H#..",
+    ".....#S.",
+    "..H.....",
+    "........"
+  ],
+  "treasury_cash": 2000,
+  "bank_cash": 100000,
+  "shop_cash": 6000,
+  "factory_cash": 8000,
+  "business_cash": [
+    {"row": 5, "col": 6, "cash": 1500}
+  ],
+  "road_condition": [
+    {"row": 4, "col": 5, "condition": 3}
+  ]
+}

@@ -1,0 +1,12 @@
+# For --dry-run and smoke tests: the model is never called, so the id does not matter.
+step: step1_naive
+model:
+  id: fake/scripted
+  provider_order: [none]
+caps:
+  max_spend_usd: 0.01
+  max_turns: 5
+  max_wall_minutes: 2
+shell:
+  python_venv: false
+  sandbox: true

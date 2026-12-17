@@ -1,0 +1,359 @@
+{
+  "seed": 42,
+  "loaded_day": 12,
+  "hashes": {
+    "12": "9f688071806708f2ca79e2e492179c828845c1e8cf05dd9248643b55f022b91f",
+    "13": "6065eb7343396441a27b29021acf1516486ee3ede085d68ef6a424e3a96ea205",
+    "14": "58c0316efe3f29730ee89f0839832eda6de8cf989b1626a9971266da12c9c239",
+    "15": "ccaebcbf7a7d06b0f4946f020f87dba62dd03dc1167c45330fd56d8ad677f92a",
+    "16": "ae5b583885968e6a5fce4e3360394dcb708053368a7f3996ead62d8531f2b49c",
+    "17": "4d5cefd340415a2905bed8484620dfc8f1aae553c1db241188acab4186241ad8",
+    "18": "c9ef645fcd6c73138889c156000bd8c46a54dac368483a33898a00f588cb2af3",
+    "19": "39d2d5aa879d16f2d3b98fb78b6c20668df95d9b433bd49fb4ea35a7dffd4914",
+    "20": "eddd5c98fb85564a8dd07169933747845ebcab8c9772244b5ef6c4c02b3aa137"
+  },
+  "state": {
+    "day": 12,
+    "seed": 42,
+    "rows": 8,
+    "cols": 8,
+    "tiles": [
+      "........",
+      ".HH.P.F.",
+      "########",
+      ".H.S.#..",
+      "....H#..",
+      ".....#S.",
+      "..H.....",
+      "........"
+    ],
+    "roads": [
+      {
+        "row": 2,
+        "col": 0,
+        "condition": 1000
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "condition": 925
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "condition": 905
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "condition": 903
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "condition": 963
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "condition": 963
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "condition": 965
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "condition": 1000
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "condition": 998
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "condition": 992
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "condition": 990
+      }
+    ],
+    "homes": [
+      {
+        "id": 1,
+        "row": 1,
+        "col": 1
+      },
+      {
+        "id": 2,
+        "row": 1,
+        "col": 2
+      },
+      {
+        "id": 4,
+        "row": 3,
+        "col": 1
+      },
+      {
+        "id": 6,
+        "row": 4,
+        "col": 4
+      },
+      {
+        "id": 8,
+        "row": 6,
+        "col": 2
+      }
+    ],
+    "businesses": [
+      {
+        "id": 3,
+        "type": "factory",
+        "row": 1,
+        "col": 6,
+        "status": "active",
+        "cash": 4500,
+        "stock": 42,
+        "price": null,
+        "fire_until": 0,
+        "broke_days": 0,
+        "credit": "good",
+        "produced": 105,
+        "bought": 0,
+        "sold": 63,
+        "lost": 0,
+        "revenue": [
+          0,
+          1000,
+          5500,
+          0,
+          500,
+          3000,
+          500
+        ],
+        "loan": null,
+        "bank": 1
+      },
+      {
+        "id": 5,
+        "type": "shop",
+        "row": 3,
+        "col": 3,
+        "status": "active",
+        "cash": 2250,
+        "stock": 7,
+        "price": 1000,
+        "fire_until": 0,
+        "broke_days": 0,
+        "credit": "good",
+        "produced": 0,
+        "bought": 57,
+        "sold": 38,
+        "lost": 12,
+        "revenue": [
+          2850,
+          4750,
+          950,
+          2850,
+          4750,
+          2850,
+          3800
+        ],
+        "loan": {
+          "principal": 10911,
+          "outstanding": 10911,
+          "installment": 2728,
+          "next_due": 17,
+          "missed": 1,
+          "bank": 1
+        },
+        "bank": 1
+      },
+      {
+        "id": 7,
+        "type": "shop",
+        "row": 5,
+        "col": 6,
+        "status": "active",
+        "cash": 0,
+        "stock": 0,
+        "price": 1000,
+        "fire_until": 0,
+        "broke_days": 4,
+        "credit": "good",
+        "produced": 0,
+        "bought": 6,
+        "sold": 3,
+        "lost": 3,
+        "revenue": [
+          0,
+          0,
+          950,
+          0,
+          950,
+          0,
+          0
+        ],
+        "loan": {
+          "principal": 2829,
+          "outstanding": 2829,
+          "installment": 708,
+          "next_due": 17,
+          "missed": 1,
+          "bank": 1
+        },
+        "bank": 1
+      }
+    ],
+    "citizens": [
+      {
+        "id": 1,
+        "status": "active",
+        "home": 1,
+        "job": 5,
+        "hired_day": 1,
+        "cash": 4420,
+        "hunger": 30,
+        "happiness": 73,
+        "commute": 2,
+        "rent_due": 14,
+        "rent_debt": 0,
+        "unhappy_days": 0,
+        "week_gross": 4961,
+        "week_tax": 496,
+        "travel": "walk"
+      },
+      {
+        "id": 2,
+        "status": "active",
+        "home": 1,
+        "job": 5,
+        "hired_day": 1,
+        "cash": 1232,
+        "hunger": 40,
+        "happiness": 68,
+        "commute": 2,
+        "rent_due": 14,
+        "rent_debt": 0,
+        "unhappy_days": 0,
+        "week_gross": 4000,
+        "week_tax": 400,
+        "travel": "walk"
+      },
+      {
+        "id": 3,
+        "status": "active",
+        "home": 2,
+        "job": 3,
+        "hired_day": 1,
+        "cash": 3955,
+        "hunger": 25,
+        "happiness": 74,
+        "commute": 4,
+        "rent_due": 14,
+        "rent_debt": 0,
+        "unhappy_days": 0,
+        "week_gross": 5000,
+        "week_tax": 500,
+        "travel": "walk"
+      },
+      {
+        "id": 4,
+        "status": "active",
+        "home": 4,
+        "job": 3,
+        "hired_day": 1,
+        "cash": 6400,
+        "hunger": 30,
+        "happiness": 60,
+        "commute": 5,
+        "rent_due": 14,
+        "rent_debt": 0,
+        "unhappy_days": 0,
+        "week_gross": 5000,
+        "week_tax": 500,
+        "travel": "walk"
+      },
+      {
+        "id": 5,
+        "status": "active",
+        "home": 6,
+        "job": 7,
+        "hired_day": 1,
+        "cash": 19,
+        "hunger": 80,
+        "happiness": 49,
+        "commute": 1,
+        "rent_due": 14,
+        "rent_debt": 1600,
+        "unhappy_days": 0,
+        "week_gross": 2229,
+        "week_tax": 222,
+        "travel": "walk"
+      },
+      {
+        "id": 6,
+        "status": "active",
+        "home": 8,
+        "job": null,
+        "hired_day": null,
+        "cash": 9000,
+        "hunger": 100,
+        "happiness": 30,
+        "commute": null,
+        "rent_due": 14,
+        "rent_debt": 0,
+        "unhappy_days": 0,
+        "week_gross": 0,
+        "week_tax": 0,
+        "travel": null
+      },
+      {
+        "id": 7,
+        "status": "active",
+        "home": 1,
+        "job": 3,
+        "hired_day": 2,
+        "cash": 21865,
+        "hunger": 40,
+        "happiness": 65,
+        "commute": 5,
+        "rent_due": 14,
+        "rent_debt": 0,
+        "unhappy_days": 0,
+        "week_gross": 5000,
+        "week_tax": 500,
+        "travel": "walk"
+      }
+    ],
+    "treasury": {
+      "cash": 3964
+    },
+    "banks": [
+      {
+        "id": 1,
+        "cash": 86260,
+        "receivable": 13740,
+        "due_from_bank": 0
+      },
+      {
+        "id": 2,
+        "cash": 0,
+        "receivable": 0,
+        "due_from_bank": 0
+      }
+    ],
+    "outside": {
+      "cash": -143865
+    },
+    "next_building_id": 9,
+    "next_citizen_id": 8,
+    "bus_off_day": 0
+  }
+}

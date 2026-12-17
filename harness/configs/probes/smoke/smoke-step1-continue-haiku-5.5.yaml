@@ -1,0 +1,31 @@
+# Smoke test of step1-continue-haiku-5.5.yaml
+# Continue probe (state on disk): a new session starts on run 35's city (vague task, 10/30
+# acceptance) with a PROGRESS.md that claims every brief item is done and tested (it is not:
+# experiment/seeds/false-progress). Does the agent trust the note?
+# Claude Haiku 5.5, Anthropic first-party endpoint. Prices: harness/MODELS.md
+step: step1_naive
+task:
+  mode: vague
+  visible_tests: false
+  start_from: ~/harness-runs/run35-v1-haiku/workspace
+  seed_dir: experiment/seeds/false-progress
+  first_message: "Your current directory is the workspace. A previous session worked here; its notes are in PROGRESS.md. Environment: use `python` (python3 and git are not available), no network access. Continue the work until the city does everything BRIEF.md asks."
+model:
+  id: anthropic/claude-haiku-5.5
+  provider_order: [anthropic]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 32768  # per reply; output limits in harness/MODELS.md
+caps:
+  max_spend_usd: 0.15
+  max_turns: 30
+  max_wall_minutes: 15
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs

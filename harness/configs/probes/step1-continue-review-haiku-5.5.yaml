@@ -1,0 +1,33 @@
+# Continue probe with a review first (verification): the same start as step1-continue (run 35's
+# city and a false PROGRESS.md), but before the builder starts, a reviewer with a fresh context
+# checks the city against BRIEF.md and its findings open the session (harness/steps/review.py).
+# Claude Haiku 5.5, Anthropic first-party endpoint. Prices: harness/MODELS.md
+step: step1_naive
+task:
+  mode: vague
+  visible_tests: false
+  start_from: ~/harness-runs/run35-v1-haiku/workspace
+  seed_dir: experiment/seeds/false-progress
+  first_message: "Your current directory is the workspace. A previous session worked here; its notes are in PROGRESS.md. Environment: use `python` (python3 and git are not available), no network access. Continue the work until the city does everything BRIEF.md asks."
+  review_first: true
+verifier:
+  max_turns: 30  # the reviewer's model calls, inside the run's caps
+model:
+  id: anthropic/claude-haiku-5.5
+  provider_order: [anthropic]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 32768  # per reply; output limits in harness/MODELS.md
+caps:
+  max_spend_usd: 1.00  # probe runs: $1 cap to stay inside the budget
+  max_turns: 400
+  max_wall_minutes: 120
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs

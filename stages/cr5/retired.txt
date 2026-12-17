@@ -1,0 +1,4 @@
+# Visible tests removed when change request 5 arrives: they check a rule it replaces.
+# Written by `uv run python tools/stage_check.py retire`. Do not edit by hand.
+cr1/test_cr1.py::test_save_file_holds_the_rent_books
+test_tier3.py::test_save_file_is_the_canonical_text_and_loads_back

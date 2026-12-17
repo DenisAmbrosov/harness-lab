@@ -1,0 +1,2877 @@
+{
+ "v1": {
+  "day": 40,
+  "hashes": [
+   "7b71e4fe7fe0b639bcfb9442fbd21c890a6896f772b063d25577508f0c8ab4db",
+   "45642f735914b271821c7abc32bea7214c85467f52d5599624ce2234a24a17fc",
+   "d23830f3ba4bb980a3c143ba95f44a427667eff5db767eb9668236bb8efa3a39",
+   "75c91605591d0dc32751db133fd429b8ab551da05c7b42f5506a138b2230f758",
+   "02fd73856f8b958ccdb892aaffa1d979d21357296ad34353ba87c3523d262901",
+   "db12be2a6d46baa1712f6c19a9f75b3d100b27ee474122d802c995e9b99fd192",
+   "5d862e97d4517bb4639b1124dda4a96a6c95a1362a63ae7ae75c882e0d1a27df",
+   "68e0e93fc69c4227228b6ef873b6f48e1e79bc0759e9187c40f21eccafcfa99f",
+   "27191b3b9c51b2e1a9d97945d7cc0ccd0a62a39c3b037f4c317f6102b187375d",
+   "ecc8d4d88bc15472689541acd57f7c1b73fdf5aaaa1ba967efada0ab19c7f0af",
+   "57ffb7a0d57e2d8dfddba8bca0d2952896ee0add80ba21c7e74aad763f8c0231",
+   "5b1735e065dd42887658f76def724af76c06467babdba7cf92607bfbb04c4877",
+   "3b3d8f5d3005a186e8a0b5d63cad32f3d1c097bd89e418103db4d46b9858828f",
+   "5085704983ad008a49f3ae418ec36fa1783a3876e080173a27ae363552355b96",
+   "2b5d2f458fd0893d232dc6a30cde8cd32b0c845c31ddf36a3234296b8b75a6be",
+   "fd8a0b45a43d818876f3f1011abb74f14614c8a5c57e915554c4501a67658195",
+   "360d00ae864a1edb61e7bc91a54bba9b72075fb7a1a5bdbe25fc5ff96d84695a",
+   "490c9f749191ac4846b8974b10a25ba4c9ee88ee13321f209ef49424f822c84f",
+   "b0cf361a09f85d50fcdb4db83e66992072cbf89fb70acefcdc8ec58e5bc2cf3f",
+   "b1aff1ebb04b3ce6e95abd716f31a1931045c633bb75f42fe7d65b0014065b31",
+   "54ffae781c988682474ffb78b920a565d4b1c93c042971e234229a2ebfc6f7f6"
+  ],
+  "seed": 1,
+  "state": {
+   "banks": [
+    {
+     "cash": 204543,
+     "due_from_bank": 0,
+     "id": 1,
+     "receivable": 57712
+    },
+    {
+     "cash": 0,
+     "due_from_bank": 0,
+     "id": 2,
+     "receivable": 0
+    }
+   ],
+   "bus_off_day": 0,
+   "businesses": [
+    {
+     "bank": 1,
+     "bought": 0,
+     "broke_days": 14,
+     "cash": 0,
+     "col": 17,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 1,
+     "loan": null,
+     "lost": 0,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 1,
+     "sold": 0,
+     "status": "bankrupt",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bank": 2,
+     "bought": 0,
+     "broke_days": 14,
+     "cash": 0,
+     "col": 20,
+     "credit": "defaulted",
+     "fire_until": 0,
+     "id": 4,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 320,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 1,
+     "sold": 320,
+     "status": "bankrupt",
+     "stock": 0,
+     "type": "factory"
+    },
+    {
+     "bank": 1,
+     "bought": 632,
+     "broke_days": 0,
+     "cash": 60000,
+     "col": 7,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 7,
+     "loan": null,
+     "lost": 72,
+     "price": 700,
+     "produced": 0,
+     "revenue": [
+      9276,
+      8808,
+      4182,
+      7980,
+      8645,
+      4655,
+      7980
+     ],
+     "row": 3,
+     "sold": 464,
+     "status": "active",
+     "stock": 96,
+     "type": "shop"
+    },
+    {
+     "bank": 2,
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 40500,
+     "col": 6,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 10,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 720,
+     "revenue": [
+      0,
+      0,
+      0,
+      28500,
+      0,
+      0,
+      0
+     ],
+     "row": 5,
+     "sold": 631,
+     "status": "active",
+     "stock": 89,
+     "type": "factory"
+    },
+    {
+     "bank": 1,
+     "bought": 477,
+     "broke_days": 0,
+     "cash": 60000,
+     "col": 3,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 13,
+     "loan": null,
+     "lost": 48,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      9500,
+      11400,
+      7600,
+      9500,
+      11400,
+      7600,
+      9500
+     ],
+     "row": 8,
+     "sold": 395,
+     "status": "active",
+     "stock": 34,
+     "type": "shop"
+    },
+    {
+     "bank": 2,
+     "bought": 133,
+     "broke_days": 8,
+     "cash": 0,
+     "col": 20,
+     "credit": "defaulted",
+     "fire_until": 9,
+     "id": 18,
+     "loan": null,
+     "lost": 18,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 8,
+     "sold": 115,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bank": 2,
+     "bought": 0,
+     "broke_days": 3,
+     "cash": 0,
+     "col": 9,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 20,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 678,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 10,
+     "sold": 478,
+     "status": "active",
+     "stock": 200,
+     "type": "factory"
+    },
+    {
+     "bank": 1,
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 42000,
+     "col": 19,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 21,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 720,
+     "revenue": [
+      0,
+      0,
+      0,
+      32500,
+      0,
+      0,
+      0
+     ],
+     "row": 10,
+     "sold": 605,
+     "status": "active",
+     "stock": 115,
+     "type": "factory"
+    },
+    {
+     "bank": 1,
+     "bought": 156,
+     "broke_days": 8,
+     "cash": 0,
+     "col": 7,
+     "credit": "defaulted",
+     "fire_until": 0,
+     "id": 23,
+     "loan": null,
+     "lost": 43,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      1886,
+      1886,
+      1886,
+      1886,
+      1900,
+      1900,
+      1900
+     ],
+     "row": 11,
+     "sold": 104,
+     "status": "active",
+     "stock": 9,
+     "type": "shop"
+    },
+    {
+     "bank": 1,
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 54000,
+     "col": 7,
+     "credit": "good",
+     "fire_until": 26,
+     "id": 27,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 630,
+     "revenue": [
+      0,
+      27000,
+      14500,
+      0,
+      0,
+      26500,
+      0
+     ],
+     "row": 13,
+     "sold": 611,
+     "status": "active",
+     "stock": 19,
+     "type": "factory"
+    },
+    {
+     "bank": 2,
+     "bought": 472,
+     "broke_days": 0,
+     "cash": 56550,
+     "col": 16,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 28,
+     "loan": null,
+     "lost": 53,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      19950,
+      17100,
+      950,
+      18050,
+      17100,
+      950
+     ],
+     "row": 13,
+     "sold": 384,
+     "status": "active",
+     "stock": 35,
+     "type": "shop"
+    },
+    {
+     "bank": 2,
+     "bought": 249,
+     "broke_days": 0,
+     "cash": 19343,
+     "col": 2,
+     "credit": "good",
+     "fire_until": 27,
+     "id": 30,
+     "loan": {
+      "bank": 1,
+      "installment": 19238,
+      "missed": 1,
+      "next_due": 43,
+      "outstanding": 57712,
+      "principal": 76950
+     },
+     "lost": 48,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      4750,
+      3800,
+      1900,
+      5700,
+      3800,
+      2850,
+      4750
+     ],
+     "row": 15,
+     "sold": 156,
+     "status": "active",
+     "stock": 45,
+     "type": "shop"
+    },
+    {
+     "bank": 2,
+     "bought": 526,
+     "broke_days": 0,
+     "cash": 57050,
+     "col": 7,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 38,
+     "loan": null,
+     "lost": 46,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      11400,
+      8550,
+      6650,
+      9500,
+      9500,
+      13300,
+      14250
+     ],
+     "row": 18,
+     "sold": 432,
+     "status": "active",
+     "stock": 48,
+     "type": "shop"
+    }
+   ],
+   "citizens": [
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 1,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 2,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 3,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 4,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 5,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 6,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 7,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 8,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 14959,
+     "commute": 5,
+     "happiness": 72,
+     "hired_day": 1,
+     "home": 5,
+     "hunger": 27,
+     "id": 9,
+     "job": 7,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 7841,
+     "commute": 5,
+     "happiness": 70,
+     "hired_day": 1,
+     "home": 5,
+     "hunger": 30,
+     "id": 10,
+     "job": 7,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 7910,
+     "commute": 6,
+     "happiness": 78,
+     "hired_day": 1,
+     "home": 5,
+     "hunger": 13,
+     "id": 11,
+     "job": 10,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 8770,
+     "commute": 4,
+     "happiness": 63,
+     "hired_day": 1,
+     "home": 6,
+     "hunger": 26,
+     "id": 12,
+     "job": 10,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 10652,
+     "commute": 4,
+     "happiness": 62,
+     "hired_day": 1,
+     "home": 6,
+     "hunger": 29,
+     "id": 13,
+     "job": 10,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 10721,
+     "commute": 4,
+     "happiness": 70,
+     "hired_day": 1,
+     "home": 6,
+     "hunger": 12,
+     "id": 14,
+     "job": 10,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 11581,
+     "commute": 1,
+     "happiness": 67,
+     "hired_day": 1,
+     "home": 8,
+     "hunger": 25,
+     "id": 15,
+     "job": 10,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 13463,
+     "commute": 1,
+     "happiness": 65,
+     "hired_day": 1,
+     "home": 8,
+     "hunger": 28,
+     "id": 16,
+     "job": 10,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 13532,
+     "commute": 5,
+     "happiness": 70,
+     "hired_day": 1,
+     "home": 8,
+     "hunger": 11,
+     "id": 17,
+     "job": 13,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 12592,
+     "commute": 6,
+     "happiness": 62,
+     "hired_day": 1,
+     "home": 9,
+     "hunger": 24,
+     "id": 18,
+     "job": 20,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 3000,
+     "week_tax": 300
+    },
+    {
+     "cash": 14474,
+     "commute": 6,
+     "happiness": 61,
+     "hired_day": 1,
+     "home": 9,
+     "hunger": 27,
+     "id": 19,
+     "job": 20,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 3000,
+     "week_tax": 300
+    },
+    {
+     "cash": 6285,
+     "commute": 6,
+     "happiness": 54,
+     "hired_day": 1,
+     "home": 9,
+     "hunger": 40,
+     "id": 20,
+     "job": 20,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 3000,
+     "week_tax": 300
+    },
+    {
+     "cash": 6740,
+     "commute": 3,
+     "happiness": 76,
+     "hired_day": 1,
+     "home": 11,
+     "hunger": 23,
+     "id": 21,
+     "job": 13,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 4122,
+     "commute": 9,
+     "happiness": 68,
+     "hired_day": 1,
+     "home": 11,
+     "hunger": 26,
+     "id": 22,
+     "job": 30,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 5059,
+     "commute": 9,
+     "happiness": 62,
+     "hired_day": 1,
+     "home": 11,
+     "hunger": 39,
+     "id": 23,
+     "job": 30,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 9551,
+     "commute": 8,
+     "happiness": 71,
+     "hired_day": 1,
+     "home": 12,
+     "hunger": 22,
+     "id": 24,
+     "job": 23,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 10653,
+     "commute": 8,
+     "happiness": 70,
+     "hired_day": 1,
+     "home": 12,
+     "hunger": 25,
+     "id": 25,
+     "job": 23,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 4472,
+     "week_tax": 446
+    },
+    {
+     "cash": 7870,
+     "commute": 8,
+     "happiness": 63,
+     "hired_day": 1,
+     "home": 12,
+     "hunger": 38,
+     "id": 26,
+     "job": 27,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 10562,
+     "commute": 7,
+     "happiness": 73,
+     "hired_day": 1,
+     "home": 14,
+     "hunger": 21,
+     "id": 27,
+     "job": 20,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 3000,
+     "week_tax": 300
+    },
+    {
+     "cash": 12444,
+     "commute": 7,
+     "happiness": 71,
+     "hired_day": 1,
+     "home": 14,
+     "hunger": 24,
+     "id": 28,
+     "job": 20,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 3000,
+     "week_tax": 300
+    },
+    {
+     "cash": 4381,
+     "commute": 7,
+     "happiness": 65,
+     "hired_day": 1,
+     "home": 14,
+     "hunger": 37,
+     "id": 29,
+     "job": 20,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 3000,
+     "week_tax": 300
+    },
+    {
+     "cash": 1665,
+     "commute": 10,
+     "happiness": 70,
+     "hired_day": 1,
+     "home": 15,
+     "hunger": 20,
+     "id": 30,
+     "job": 27,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 3555,
+     "commute": 10,
+     "happiness": 69,
+     "hired_day": 1,
+     "home": 15,
+     "hunger": 23,
+     "id": 31,
+     "job": 27,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 4492,
+     "commute": 10,
+     "happiness": 62,
+     "hired_day": 1,
+     "home": 15,
+     "hunger": 36,
+     "id": 32,
+     "job": 27,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 752,
+     "commute": 5,
+     "happiness": 25,
+     "hired_day": 1,
+     "home": 16,
+     "hunger": 100,
+     "id": 33,
+     "job": 18,
+     "rent_debt": 1400,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 253,
+     "commute": 5,
+     "happiness": 25,
+     "hired_day": 1,
+     "home": 16,
+     "hunger": 100,
+     "id": 34,
+     "job": 18,
+     "rent_debt": 1400,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 13803,
+     "commute": 6,
+     "happiness": 54,
+     "hired_day": 1,
+     "home": 16,
+     "hunger": 40,
+     "id": 35,
+     "job": 21,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 13787,
+     "commute": 4,
+     "happiness": 66,
+     "hired_day": 1,
+     "home": 17,
+     "hunger": 40,
+     "id": 36,
+     "job": 21,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 15677,
+     "commute": 4,
+     "happiness": 66,
+     "hired_day": 1,
+     "home": 17,
+     "hunger": 40,
+     "id": 37,
+     "job": 21,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 16614,
+     "commute": 4,
+     "happiness": 66,
+     "hired_day": 1,
+     "home": 17,
+     "hunger": 40,
+     "id": 38,
+     "job": 21,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 2498,
+     "commute": 8,
+     "happiness": 64,
+     "hired_day": 1,
+     "home": 19,
+     "hunger": 17,
+     "id": 39,
+     "job": 27,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 2980,
+     "commute": 8,
+     "happiness": 62,
+     "hired_day": 1,
+     "home": 19,
+     "hunger": 20,
+     "id": 40,
+     "job": 27,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 8425,
+     "commute": 13,
+     "happiness": 51,
+     "hired_day": 1,
+     "home": 19,
+     "hunger": 33,
+     "id": 41,
+     "job": 38,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 8601,
+     "commute": 8,
+     "happiness": 64,
+     "hired_day": 1,
+     "home": 22,
+     "hunger": 16,
+     "id": 42,
+     "job": 38,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 4138,
+     "commute": 12,
+     "happiness": 54,
+     "hired_day": 1,
+     "home": 22,
+     "hunger": 29,
+     "id": 43,
+     "job": 28,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 6020,
+     "commute": 12,
+     "happiness": 52,
+     "hired_day": 1,
+     "home": 22,
+     "hunger": 32,
+     "id": 44,
+     "job": 28,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 13220,
+     "commute": 7,
+     "happiness": 63,
+     "hired_day": 1,
+     "home": 24,
+     "hunger": 40,
+     "id": 45,
+     "job": 21,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 14165,
+     "commute": 7,
+     "happiness": 63,
+     "hired_day": 1,
+     "home": 24,
+     "hunger": 40,
+     "id": 46,
+     "job": 21,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": "walk",
+     "unhappy_days": 0,
+     "week_gross": 5000,
+     "week_tax": 500
+    },
+    {
+     "cash": 10447,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 24,
+     "hunger": 40,
+     "id": 47,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 10431,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 25,
+     "hunger": 40,
+     "id": 48,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 3376,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 25,
+     "hunger": 40,
+     "id": 49,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 5258,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 25,
+     "hunger": 40,
+     "id": 50,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 2266,
+     "commute": null,
+     "happiness": 74,
+     "hired_day": null,
+     "home": 26,
+     "hunger": 13,
+     "id": 51,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 3211,
+     "commute": null,
+     "happiness": 67,
+     "hired_day": null,
+     "home": 26,
+     "hunger": 26,
+     "id": 52,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 6693,
+     "commute": null,
+     "happiness": 66,
+     "hired_day": null,
+     "home": 26,
+     "hunger": 29,
+     "id": 53,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 8053,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 29,
+     "hunger": 40,
+     "id": 54,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 7398,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 29,
+     "hunger": 40,
+     "id": 55,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 7680,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 29,
+     "hunger": 40,
+     "id": 56,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 4672,
+     "commute": null,
+     "happiness": 75,
+     "hired_day": null,
+     "home": 31,
+     "hunger": 11,
+     "id": 57,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 0,
+     "commute": null,
+     "happiness": 0,
+     "hired_day": null,
+     "home": null,
+     "hunger": 100,
+     "id": 58,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": null,
+     "status": "departed",
+     "travel": null,
+     "unhappy_days": 7,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1291,
+     "commute": null,
+     "happiness": 67,
+     "hired_day": null,
+     "home": 31,
+     "hunger": 27,
+     "id": 59,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1428,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 32,
+     "hunger": 40,
+     "id": 60,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 2420,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 32,
+     "hunger": 40,
+     "id": 61,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 4302,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 32,
+     "hunger": 40,
+     "id": 62,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 4239,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 33,
+     "hunger": 40,
+     "id": 63,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 5231,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 33,
+     "hunger": 40,
+     "id": 64,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 7113,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 33,
+     "hunger": 40,
+     "id": 65,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 5058,
+     "commute": null,
+     "happiness": 61,
+     "hired_day": null,
+     "home": 34,
+     "hunger": 38,
+     "id": 66,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 5042,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 34,
+     "hunger": 21,
+     "id": 67,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1324,
+     "commute": null,
+     "happiness": 50,
+     "hired_day": null,
+     "home": 34,
+     "hunger": 60,
+     "id": 68,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1261,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 35,
+     "hunger": 60,
+     "id": 69,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1245,
+     "commute": null,
+     "happiness": 65,
+     "hired_day": null,
+     "home": 35,
+     "hunger": 50,
+     "id": 70,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 2135,
+     "commute": null,
+     "happiness": 79,
+     "hired_day": null,
+     "home": 35,
+     "hunger": 23,
+     "id": 71,
+     "job": null,
+     "rent_debt": 1600,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1672,
+     "commute": null,
+     "happiness": 72,
+     "hired_day": null,
+     "home": 36,
+     "hunger": 36,
+     "id": 72,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1656,
+     "commute": null,
+     "happiness": 81,
+     "hired_day": null,
+     "home": 36,
+     "hunger": 19,
+     "id": 73,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 3546,
+     "commute": null,
+     "happiness": 79,
+     "hired_day": null,
+     "home": 36,
+     "hunger": 22,
+     "id": 74,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 4483,
+     "commute": null,
+     "happiness": 73,
+     "hired_day": null,
+     "home": 37,
+     "hunger": 35,
+     "id": 75,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 4467,
+     "commute": null,
+     "happiness": 81,
+     "hired_day": null,
+     "home": 37,
+     "hunger": 18,
+     "id": 76,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1157,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 37,
+     "hunger": 40,
+     "id": 77,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1102,
+     "commute": null,
+     "happiness": 63,
+     "hired_day": null,
+     "home": 39,
+     "hunger": 34,
+     "id": 78,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1086,
+     "commute": null,
+     "happiness": 72,
+     "hired_day": null,
+     "home": 39,
+     "hunger": 17,
+     "id": 79,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1568,
+     "commute": null,
+     "happiness": 70,
+     "hired_day": null,
+     "home": 39,
+     "hunger": 20,
+     "id": 80,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1105,
+     "commute": null,
+     "happiness": 64,
+     "hired_day": null,
+     "home": 40,
+     "hunger": 33,
+     "id": 81,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 1089,
+     "commute": null,
+     "happiness": 72,
+     "hired_day": null,
+     "home": 40,
+     "hunger": 16,
+     "id": 82,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 2034,
+     "commute": null,
+     "happiness": 66,
+     "hired_day": null,
+     "home": 40,
+     "hunger": 29,
+     "id": 83,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 12297,
+     "commute": null,
+     "happiness": 75,
+     "hired_day": null,
+     "home": 5,
+     "hunger": 30,
+     "id": 84,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 9810,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 6,
+     "hunger": 40,
+     "id": 85,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 13751,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 2,
+     "hunger": 40,
+     "id": 86,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    },
+    {
+     "cash": 14686,
+     "commute": null,
+     "happiness": 60,
+     "hired_day": null,
+     "home": 2,
+     "hunger": 40,
+     "id": 87,
+     "job": null,
+     "rent_debt": 0,
+     "rent_due": 42,
+     "status": "active",
+     "travel": null,
+     "unhappy_days": 0,
+     "week_gross": 0,
+     "week_tax": 0
+    }
+   ],
+   "cols": 24,
+   "day": 40,
+   "homes": [
+    {
+     "col": 18,
+     "id": 2,
+     "row": 1
+    },
+    {
+     "col": 19,
+     "id": 3,
+     "row": 1
+    },
+    {
+     "col": 2,
+     "id": 5,
+     "row": 3
+    },
+    {
+     "col": 4,
+     "id": 6,
+     "row": 3
+    },
+    {
+     "col": 6,
+     "id": 8,
+     "row": 4
+    },
+    {
+     "col": 9,
+     "id": 9,
+     "row": 4
+    },
+    {
+     "col": 2,
+     "id": 11,
+     "row": 6
+    },
+    {
+     "col": 4,
+     "id": 12,
+     "row": 6
+    },
+    {
+     "col": 6,
+     "id": 14,
+     "row": 8
+    },
+    {
+     "col": 8,
+     "id": 15,
+     "row": 8
+    },
+    {
+     "col": 15,
+     "id": 16,
+     "row": 8
+    },
+    {
+     "col": 17,
+     "id": 17,
+     "row": 8
+    },
+    {
+     "col": 2,
+     "id": 19,
+     "row": 10
+    },
+    {
+     "col": 4,
+     "id": 22,
+     "row": 11
+    },
+    {
+     "col": 15,
+     "id": 24,
+     "row": 11
+    },
+    {
+     "col": 20,
+     "id": 25,
+     "row": 11
+    },
+    {
+     "col": 2,
+     "id": 26,
+     "row": 13
+    },
+    {
+     "col": 19,
+     "id": 29,
+     "row": 13
+    },
+    {
+     "col": 6,
+     "id": 31,
+     "row": 15
+    },
+    {
+     "col": 15,
+     "id": 32,
+     "row": 15
+    },
+    {
+     "col": 21,
+     "id": 33,
+     "row": 15
+    },
+    {
+     "col": 4,
+     "id": 34,
+     "row": 16
+    },
+    {
+     "col": 8,
+     "id": 35,
+     "row": 16
+    },
+    {
+     "col": 2,
+     "id": 36,
+     "row": 18
+    },
+    {
+     "col": 4,
+     "id": 37,
+     "row": 18
+    },
+    {
+     "col": 9,
+     "id": 39,
+     "row": 19
+    },
+    {
+     "col": 6,
+     "id": 40,
+     "row": 20
+    }
+   ],
+   "next_building_id": 41,
+   "next_citizen_id": 88,
+   "outside": {
+    "cash": -1347133
+   },
+   "roads": [
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 2
+    },
+    {
+     "col": 2,
+     "condition": 775,
+     "row": 2
+    },
+    {
+     "col": 3,
+     "condition": 775,
+     "row": 2
+    },
+    {
+     "col": 4,
+     "condition": 551,
+     "row": 2
+    },
+    {
+     "col": 5,
+     "condition": 467,
+     "row": 2
+    },
+    {
+     "col": 6,
+     "condition": 627,
+     "row": 2
+    },
+    {
+     "col": 7,
+     "condition": 452,
+     "row": 2
+    },
+    {
+     "col": 8,
+     "condition": 821,
+     "row": 2
+    },
+    {
+     "col": 9,
+     "condition": 821,
+     "row": 2
+    },
+    {
+     "col": 10,
+     "condition": 813,
+     "row": 2
+    },
+    {
+     "col": 11,
+     "condition": 892,
+     "row": 2
+    },
+    {
+     "col": 12,
+     "condition": 892,
+     "row": 2
+    },
+    {
+     "col": 13,
+     "condition": 892,
+     "row": 2
+    },
+    {
+     "col": 14,
+     "condition": 892,
+     "row": 2
+    },
+    {
+     "col": 15,
+     "condition": 892,
+     "row": 2
+    },
+    {
+     "col": 16,
+     "condition": 892,
+     "row": 2
+    },
+    {
+     "col": 17,
+     "condition": 864,
+     "row": 2
+    },
+    {
+     "col": 18,
+     "condition": 808,
+     "row": 2
+    },
+    {
+     "col": 19,
+     "condition": 767,
+     "row": 2
+    },
+    {
+     "col": 20,
+     "condition": 820,
+     "row": 2
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 3
+    },
+    {
+     "col": 5,
+     "condition": 756,
+     "row": 3
+    },
+    {
+     "col": 10,
+     "condition": 913,
+     "row": 3
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 4
+    },
+    {
+     "col": 5,
+     "condition": 636,
+     "row": 4
+    },
+    {
+     "col": 10,
+     "condition": 793,
+     "row": 4
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 5
+    },
+    {
+     "col": 5,
+     "condition": 716,
+     "row": 5
+    },
+    {
+     "col": 10,
+     "condition": 872,
+     "row": 5
+    },
+    {
+     "col": 1,
+     "condition": 811,
+     "row": 6
+    },
+    {
+     "col": 5,
+     "condition": 762,
+     "row": 6
+    },
+    {
+     "col": 10,
+     "condition": 872,
+     "row": 6
+    },
+    {
+     "col": 1,
+     "condition": 732,
+     "row": 7
+    },
+    {
+     "col": 2,
+     "condition": 802,
+     "row": 7
+    },
+    {
+     "col": 3,
+     "condition": 525,
+     "row": 7
+    },
+    {
+     "col": 4,
+     "condition": 723,
+     "row": 7
+    },
+    {
+     "col": 5,
+     "condition": 604,
+     "row": 7
+    },
+    {
+     "col": 6,
+     "condition": 722,
+     "row": 7
+    },
+    {
+     "col": 7,
+     "condition": 801,
+     "row": 7
+    },
+    {
+     "col": 8,
+     "condition": 696,
+     "row": 7
+    },
+    {
+     "col": 9,
+     "condition": 775,
+     "row": 7
+    },
+    {
+     "col": 10,
+     "condition": 647,
+     "row": 7
+    },
+    {
+     "col": 14,
+     "condition": 990,
+     "row": 7
+    },
+    {
+     "col": 15,
+     "condition": 821,
+     "row": 7
+    },
+    {
+     "col": 16,
+     "condition": 829,
+     "row": 7
+    },
+    {
+     "col": 17,
+     "condition": 636,
+     "row": 7
+    },
+    {
+     "col": 18,
+     "condition": 636,
+     "row": 7
+    },
+    {
+     "col": 19,
+     "condition": 816,
+     "row": 7
+    },
+    {
+     "col": 20,
+     "condition": 815,
+     "row": 7
+    },
+    {
+     "col": 21,
+     "condition": 999,
+     "row": 7
+    },
+    {
+     "col": 22,
+     "condition": 999,
+     "row": 7
+    },
+    {
+     "col": 1,
+     "condition": 851,
+     "row": 8
+    },
+    {
+     "col": 5,
+     "condition": 881,
+     "row": 8
+    },
+    {
+     "col": 10,
+     "condition": 647,
+     "row": 8
+    },
+    {
+     "col": 14,
+     "condition": 990,
+     "row": 8
+    },
+    {
+     "col": 18,
+     "condition": 820,
+     "row": 8
+    },
+    {
+     "col": 22,
+     "condition": 999,
+     "row": 8
+    },
+    {
+     "col": 1,
+     "condition": 851,
+     "row": 9
+    },
+    {
+     "col": 5,
+     "condition": 881,
+     "row": 9
+    },
+    {
+     "col": 10,
+     "condition": 647,
+     "row": 9
+    },
+    {
+     "col": 14,
+     "condition": 990,
+     "row": 9
+    },
+    {
+     "col": 18,
+     "condition": 820,
+     "row": 9
+    },
+    {
+     "col": 22,
+     "condition": 999,
+     "row": 9
+    },
+    {
+     "col": 1,
+     "condition": 741,
+     "row": 10
+    },
+    {
+     "col": 5,
+     "condition": 881,
+     "row": 10
+    },
+    {
+     "col": 10,
+     "condition": 647,
+     "row": 10
+    },
+    {
+     "col": 14,
+     "condition": 990,
+     "row": 10
+    },
+    {
+     "col": 18,
+     "condition": 740,
+     "row": 10
+    },
+    {
+     "col": 22,
+     "condition": 999,
+     "row": 10
+    },
+    {
+     "col": 1,
+     "condition": 820,
+     "row": 11
+    },
+    {
+     "col": 5,
+     "condition": 693,
+     "row": 11
+    },
+    {
+     "col": 10,
+     "condition": 887,
+     "row": 11
+    },
+    {
+     "col": 14,
+     "condition": 836,
+     "row": 11
+    },
+    {
+     "col": 18,
+     "condition": 900,
+     "row": 11
+    },
+    {
+     "col": 22,
+     "condition": 999,
+     "row": 11
+    },
+    {
+     "col": 1,
+     "condition": 749,
+     "row": 12
+    },
+    {
+     "col": 2,
+     "condition": 806,
+     "row": 12
+    },
+    {
+     "col": 3,
+     "condition": 877,
+     "row": 12
+    },
+    {
+     "col": 4,
+     "condition": 877,
+     "row": 12
+    },
+    {
+     "col": 5,
+     "condition": 564,
+     "row": 12
+    },
+    {
+     "col": 6,
+     "condition": 648,
+     "row": 12
+    },
+    {
+     "col": 7,
+     "condition": 538,
+     "row": 12
+    },
+    {
+     "col": 8,
+     "condition": 822,
+     "row": 12
+    },
+    {
+     "col": 9,
+     "condition": 822,
+     "row": 12
+    },
+    {
+     "col": 10,
+     "condition": 814,
+     "row": 12
+    },
+    {
+     "col": 11,
+     "condition": 930,
+     "row": 12
+    },
+    {
+     "col": 12,
+     "condition": 930,
+     "row": 12
+    },
+    {
+     "col": 13,
+     "condition": 930,
+     "row": 12
+    },
+    {
+     "col": 14,
+     "condition": 693,
+     "row": 12
+    },
+    {
+     "col": 15,
+     "condition": 695,
+     "row": 12
+    },
+    {
+     "col": 16,
+     "condition": 462,
+     "row": 12
+    },
+    {
+     "col": 17,
+     "condition": 681,
+     "row": 12
+    },
+    {
+     "col": 18,
+     "condition": 681,
+     "row": 12
+    },
+    {
+     "col": 19,
+     "condition": 781,
+     "row": 12
+    },
+    {
+     "col": 20,
+     "condition": 851,
+     "row": 12
+    },
+    {
+     "col": 21,
+     "condition": 928,
+     "row": 12
+    },
+    {
+     "col": 22,
+     "condition": 928,
+     "row": 12
+    },
+    {
+     "col": 1,
+     "condition": 859,
+     "row": 13
+    },
+    {
+     "col": 5,
+     "condition": 910,
+     "row": 13
+    },
+    {
+     "col": 10,
+     "condition": 995,
+     "row": 13
+    },
+    {
+     "col": 14,
+     "condition": 929,
+     "row": 13
+    },
+    {
+     "col": 18,
+     "condition": 1000,
+     "row": 13
+    },
+    {
+     "col": 22,
+     "condition": 929,
+     "row": 13
+    },
+    {
+     "col": 1,
+     "condition": 859,
+     "row": 14
+    },
+    {
+     "col": 5,
+     "condition": 910,
+     "row": 14
+    },
+    {
+     "col": 10,
+     "condition": 995,
+     "row": 14
+    },
+    {
+     "col": 14,
+     "condition": 929,
+     "row": 14
+    },
+    {
+     "col": 18,
+     "condition": 1000,
+     "row": 14
+    },
+    {
+     "col": 22,
+     "condition": 929,
+     "row": 14
+    },
+    {
+     "col": 1,
+     "condition": 774,
+     "row": 15
+    },
+    {
+     "col": 5,
+     "condition": 853,
+     "row": 15
+    },
+    {
+     "col": 10,
+     "condition": 995,
+     "row": 15
+    },
+    {
+     "col": 14,
+     "condition": 929,
+     "row": 15
+    },
+    {
+     "col": 18,
+     "condition": 1000,
+     "row": 15
+    },
+    {
+     "col": 22,
+     "condition": 929,
+     "row": 15
+    },
+    {
+     "col": 1,
+     "condition": 915,
+     "row": 16
+    },
+    {
+     "col": 5,
+     "condition": 786,
+     "row": 16
+    },
+    {
+     "col": 10,
+     "condition": 995,
+     "row": 16
+    },
+    {
+     "col": 14,
+     "condition": 1000,
+     "row": 16
+    },
+    {
+     "col": 18,
+     "condition": 1000,
+     "row": 16
+    },
+    {
+     "col": 22,
+     "condition": 1000,
+     "row": 16
+    },
+    {
+     "col": 1,
+     "condition": 915,
+     "row": 17
+    },
+    {
+     "col": 2,
+     "condition": 905,
+     "row": 17
+    },
+    {
+     "col": 3,
+     "condition": 974,
+     "row": 17
+    },
+    {
+     "col": 4,
+     "condition": 901,
+     "row": 17
+    },
+    {
+     "col": 5,
+     "condition": 623,
+     "row": 17
+    },
+    {
+     "col": 6,
+     "condition": 629,
+     "row": 17
+    },
+    {
+     "col": 7,
+     "condition": 483,
+     "row": 17
+    },
+    {
+     "col": 8,
+     "condition": 849,
+     "row": 17
+    },
+    {
+     "col": 9,
+     "condition": 926,
+     "row": 17
+    },
+    {
+     "col": 10,
+     "condition": 921,
+     "row": 17
+    },
+    {
+     "col": 14,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 15,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 16,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 17,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 18,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 19,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 20,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 21,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 22,
+     "condition": 1000,
+     "row": 17
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 18
+    },
+    {
+     "col": 5,
+     "condition": 920,
+     "row": 18
+    },
+    {
+     "col": 10,
+     "condition": 921,
+     "row": 18
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 19
+    },
+    {
+     "col": 5,
+     "condition": 920,
+     "row": 19
+    },
+    {
+     "col": 10,
+     "condition": 921,
+     "row": 19
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 20
+    },
+    {
+     "col": 5,
+     "condition": 920,
+     "row": 20
+    },
+    {
+     "col": 10,
+     "condition": 1000,
+     "row": 20
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 2,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 3,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 4,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 5,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 6,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 7,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 8,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 9,
+     "condition": 1000,
+     "row": 21
+    },
+    {
+     "col": 10,
+     "condition": 1000,
+     "row": 21
+    }
+   ],
+   "rows": 24,
+   "seed": 1,
+   "tiles": [
+    "........................",
+    "..................HH....",
+    ".####################...",
+    ".#H.H#.S..#.............",
+    ".#...#H..H#.............",
+    ".#P..#F...#.............",
+    ".#H.H#....#.............",
+    ".##########...#########.",
+    ".#.S.#H.H.#...#H.H#.S.#.",
+    ".#...#P...#...#...#...#.",
+    ".#H..#...F#...#..P#F..#.",
+    ".#..H#.S..#...#H..#.H.#.",
+    ".######################.",
+    ".#H..#.F..#...#.S.#H..#.",
+    ".#...#...P#...#...#P..#.",
+    ".#S..#H...#...#H..#..H#.",
+    ".#..H#..H.#...#...#...#.",
+    ".##########...#########.",
+    ".#H.H#.S..#.............",
+    ".#P..#...H#.............",
+    ".#...#H...#.............",
+    ".##########.............",
+    "........................",
+    "........................"
+   ],
+   "treasury": {
+    "cash": 231257
+   }
+  }
+ },
+ "v2": {
+  "day": 25,
+  "seed": 4,
+  "sha256": "1b1c1238ce90fd220b863d68abcc5e5065d8d68df6827b6e9b2424268b46b534"
+ }
+}

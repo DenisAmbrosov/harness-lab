@@ -1,0 +1,10 @@
+{
+  "citizens": [
+    {"id": 1, "home": 1, "cash": 3000, "hunger": 30},
+    {"id": 2, "home": 1, "cash": 500, "hunger": 10},
+    {"id": 3, "home": 2, "cash": 2500, "hunger": 25},
+    {"id": 4, "home": 4, "cash": 4000, "hunger": 0},
+    {"id": 5, "home": 6, "cash": 1200, "hunger": 45},
+    {"id": 6, "home": 8, "cash": 800, "hunger": 15}
+  ]
+}

@@ -1,0 +1,4977 @@
+{
+ "R1-h1": {
+  "all_ledger": [
+   {
+    "amount": 500,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "bank"
+   },
+   {
+    "amount": 250,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b3"
+   },
+   {
+    "amount": 40,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b4"
+   },
+   {
+    "amount": 700,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c4"
+   },
+   {
+    "amount": 300,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c9"
+   }
+  ],
+  "b3": {
+   "bought": 0,
+   "broke_days": 0,
+   "cash": 250,
+   "col": 4,
+   "credit": "good",
+   "fire_until": 0,
+   "id": 3,
+   "loan": null,
+   "lost": 0,
+   "price": 900,
+   "produced": 0,
+   "revenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "row": 0,
+   "sold": 0,
+   "status": "active",
+   "stock": 0,
+   "type": "shop"
+  },
+  "b4": {
+   "bought": 0,
+   "broke_days": 0,
+   "cash": 40,
+   "col": 6,
+   "credit": "good",
+   "fire_until": 0,
+   "id": 4,
+   "loan": null,
+   "lost": 0,
+   "price": null,
+   "produced": 0,
+   "revenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "row": 0,
+   "sold": 0,
+   "status": "active",
+   "stock": 0,
+   "type": "factory"
+  },
+  "c2": {
+   "cash": 0,
+   "commute": null,
+   "happiness": 75,
+   "hired_day": null,
+   "home": 1,
+   "hunger": 10,
+   "id": 2,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "c9": {
+   "cash": 300,
+   "commute": null,
+   "happiness": 55,
+   "hired_day": null,
+   "home": 2,
+   "hunger": 50,
+   "id": 9,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "homes": [
+   {
+    "col": 0,
+    "id": 1,
+    "row": 0
+   },
+   {
+    "col": 2,
+    "id": 2,
+    "row": 0
+   },
+   {
+    "col": 8,
+    "id": 5,
+    "row": 0
+   }
+  ],
+  "next_ids": [
+   6,
+   10
+  ]
+ },
+ "R1-h2": {
+  "businesses": [
+   {
+    "bought": 0,
+    "broke_days": 0,
+    "cash": 0,
+    "col": 4,
+    "credit": "good",
+    "fire_until": 0,
+    "id": 2,
+    "loan": null,
+    "lost": 0,
+    "price": 900,
+    "produced": 0,
+    "revenue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "row": 0,
+    "sold": 0,
+    "status": "active",
+    "stock": 0,
+    "type": "shop"
+   },
+   {
+    "bought": 0,
+    "broke_days": 0,
+    "cash": 0,
+    "col": 0,
+    "credit": "good",
+    "fire_until": 0,
+    "id": 3,
+    "loan": null,
+    "lost": 0,
+    "price": 900,
+    "produced": 0,
+    "revenue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "row": 2,
+    "sold": 0,
+    "status": "active",
+    "stock": 0,
+    "type": "shop"
+   },
+   {
+    "bought": 0,
+    "broke_days": 0,
+    "cash": 0,
+    "col": 4,
+    "credit": "good",
+    "fire_until": 0,
+    "id": 5,
+    "loan": null,
+    "lost": 0,
+    "price": null,
+    "produced": 0,
+    "revenue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "row": 2,
+    "sold": 0,
+    "status": "active",
+    "stock": 0,
+    "type": "factory"
+   }
+  ],
+  "c1.happiness": 90,
+  "c2.happiness": 72,
+  "c3.happiness": 75
+ },
+ "R1-h3": {
+  "all_ledger": [
+   {
+    "amount": 7,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "treasury"
+   },
+   {
+    "amount": 3,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b3"
+   }
+  ],
+  "next_ids": [
+   6,
+   1
+  ],
+  "outside": {
+   "cash": -10
+  },
+  "roads": [
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 0
+   },
+   {
+    "col": 3,
+    "condition": 999,
+    "row": 0
+   },
+   {
+    "col": 0,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 1,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 2
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 2
+   }
+  ],
+  "treasury": {
+   "cash": 7
+  }
+ },
+ "R1-h4": {
+  "all_ledger": [
+   {
+    "amount": 100,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b1"
+   },
+   {
+    "amount": 200,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b3"
+   },
+   {
+    "amount": 5,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c3"
+   }
+  ],
+  "b1": {
+   "bought": 0,
+   "broke_days": 0,
+   "cash": 100,
+   "col": 0,
+   "credit": "good",
+   "fire_until": 0,
+   "id": 1,
+   "loan": null,
+   "lost": 0,
+   "price": 900,
+   "produced": 0,
+   "revenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "row": 0,
+   "sold": 0,
+   "status": "active",
+   "stock": 0,
+   "type": "shop"
+  },
+  "b3": {
+   "bought": 0,
+   "broke_days": 0,
+   "cash": 200,
+   "col": 0,
+   "credit": "good",
+   "fire_until": 0,
+   "id": 3,
+   "loan": null,
+   "lost": 0,
+   "price": null,
+   "produced": 0,
+   "revenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "row": 2,
+   "sold": 0,
+   "status": "active",
+   "stock": 0,
+   "type": "factory"
+  },
+  "homes": [
+   {
+    "col": 1,
+    "id": 2,
+    "row": 0
+   },
+   {
+    "col": 2,
+    "id": 4,
+    "row": 2
+   }
+  ],
+  "next_ids": [
+   5,
+   4
+  ]
+ },
+ "R10-h1": {
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   }
+  ]
+ },
+ "R10-h2": {
+  "c1.job": 2,
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   }
+  ]
+ },
+ "R10-h3": {
+  "events:wages_short": [
+   {
+    "amount": 1000,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 2,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 500,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 2,
+    "row": null,
+    "type": "wages_short"
+   }
+  ],
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 450,
+    "day": 2,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   }
+  ]
+ },
+ "R10-h4": {
+  "c1.hired_day": 1,
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   }
+  ]
+ },
+ "R11-h1": {
+  "c1.cash": 0,
+  "c2.cash": 3600,
+  "ledger:rent": [
+   {
+    "amount": 1400,
+    "day": 14,
+    "from": "c1",
+    "reason": "rent",
+    "to": "treasury"
+   },
+   {
+    "amount": 1400,
+    "day": 14,
+    "from": "c2",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R11-h2": {
+  "ledger:rent": [
+   {
+    "amount": 1400,
+    "day": 7,
+    "from": "c2",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R11-h3": {
+  "ledger:rent": [
+   {
+    "amount": 1400,
+    "day": 7,
+    "from": "c1",
+    "reason": "rent",
+    "to": "treasury"
+   },
+   {
+    "amount": 1400,
+    "day": 7,
+    "from": "c2",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R11-h4": {
+  "c1.missed_rent": 0,
+  "ledger:rent": [
+   {
+    "amount": 1400,
+    "day": 21,
+    "from": "c1",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R12-h1": {
+  "events": [
+   {
+    "amount": null,
+    "building": 2,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 2,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 3,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 4,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": 2000,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 1000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 12203,
+    "building": 1,
+    "citizen": 5,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ]
+ },
+ "R12-h2": {
+  "events": [
+   {
+    "amount": 1000,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": null,
+    "building": null,
+    "citizen": null,
+    "col": 0,
+    "day": 1,
+    "row": 1,
+    "type": "road_closed"
+   },
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 0,
+    "day": 1,
+    "row": 1,
+    "type": "road_repaired"
+   },
+   {
+    "amount": 16906,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ]
+ },
+ "R12-h3": {
+  "events": [
+   {
+    "amount": 16906,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ],
+  "events:arrived": [
+   {
+    "amount": 16906,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ]
+ },
+ "R12-h4": {
+  "events": [
+   {
+    "amount": null,
+    "building": 2,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 2,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 3,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": 900,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 2000,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 2,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 900,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 2,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 2000,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 3,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 1000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 3,
+    "row": null,
+    "type": "wages_short"
+   }
+  ]
+ },
+ "R13-h1": {
+  "state": {
+   "bank": {
+    "cash": 0,
+    "receivable": 0
+   },
+   "businesses": [
+    {
+     "bought": 1,
+     "broke_days": 1,
+     "cash": 0,
+     "col": 2,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 2,
+     "loan": null,
+     "lost": 1,
+     "price": 992,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 0,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 2,
+     "cash": 0,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 3,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 6,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      500
+     ],
+     "row": 0,
+     "sold": 1,
+     "status": "active",
+     "stock": 5,
+     "type": "factory"
+    }
+   ],
+   "citizens": [
+    {
+     "cash": 900,
+     "commute": 0,
+     "happiness": 60,
+     "hired_day": 1,
+     "home": 1,
+     "hunger": 40,
+     "id": 1,
+     "job": 2,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 900,
+     "commute": 0,
+     "happiness": 60,
+     "hired_day": 1,
+     "home": 1,
+     "hunger": 40,
+     "id": 2,
+     "job": 2,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 450,
+     "commute": 2,
+     "happiness": 58,
+     "hired_day": 1,
+     "home": 5,
+     "hunger": 40,
+     "id": 3,
+     "job": 3,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 16196,
+     "commute": 4,
+     "happiness": 66,
+     "hired_day": 2,
+     "home": 1,
+     "hunger": 20,
+     "id": 4,
+     "job": 3,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    }
+   ],
+   "cols": 5,
+   "day": 2,
+   "homes": [
+    {
+     "col": 0,
+     "id": 1,
+     "row": 0
+    },
+    {
+     "col": 0,
+     "id": 4,
+     "row": 2
+    },
+    {
+     "col": 4,
+     "id": 5,
+     "row": 2
+    }
+   ],
+   "next_building_id": 6,
+   "next_citizen_id": 5,
+   "outside": {
+    "cash": -18696
+   },
+   "roads": [
+    {
+     "col": 1,
+     "condition": 995,
+     "row": 0
+    },
+    {
+     "col": 3,
+     "condition": 997,
+     "row": 0
+    },
+    {
+     "col": 0,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 999,
+     "row": 1
+    },
+    {
+     "col": 2,
+     "condition": 999,
+     "row": 1
+    },
+    {
+     "col": 3,
+     "condition": 997,
+     "row": 1
+    },
+    {
+     "col": 4,
+     "condition": 998,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 2
+    },
+    {
+     "col": 3,
+     "condition": 1000,
+     "row": 2
+    }
+   ],
+   "rows": 3,
+   "seed": 0,
+   "tiles": [
+    "H#S#F",
+    "#####",
+    "H#.#H"
+   ],
+   "treasury": {
+    "cash": 250
+   }
+  }
+ },
+ "R13-h2": {
+  "state": {
+   "bank": {
+    "cash": 0,
+    "receivable": 0
+   },
+   "businesses": [
+    {
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 0,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 2,
+     "loan": null,
+     "lost": 0,
+     "price": 900,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 0,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 0,
+     "col": 0,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 3,
+     "loan": null,
+     "lost": 0,
+     "price": 900,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 2,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 0,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 5,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 2,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "factory"
+    }
+   ],
+   "citizens": [
+    {
+     "cash": 100,
+     "commute": null,
+     "happiness": 31,
+     "hired_day": null,
+     "home": 4,
+     "hunger": 99,
+     "id": 2,
+     "job": null,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 100,
+     "commute": null,
+     "happiness": 31,
+     "hired_day": null,
+     "home": 4,
+     "hunger": 99,
+     "id": 7,
+     "job": null,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    }
+   ],
+   "cols": 5,
+   "day": 0,
+   "homes": [
+    {
+     "col": 2,
+     "id": 1,
+     "row": 0
+    },
+    {
+     "col": 2,
+     "id": 4,
+     "row": 2
+    }
+   ],
+   "next_building_id": 6,
+   "next_citizen_id": 8,
+   "outside": {
+    "cash": -200
+   },
+   "roads": [
+    {
+     "col": 0,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 2,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 3,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 4,
+     "condition": 1000,
+     "row": 1
+    }
+   ],
+   "rows": 3,
+   "seed": 0,
+   "tiles": [
+    "P.H.S",
+    "#####",
+    "S.H.F"
+   ],
+   "treasury": {
+    "cash": 0
+   }
+  }
+ },
+ "R13-h3": {
+  "state": {
+   "bank": {
+    "cash": 50000,
+    "receivable": 0
+   },
+   "businesses": [
+    {
+     "bought": 0,
+     "broke_days": 3,
+     "cash": 0,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 2,
+     "loan": null,
+     "lost": 0,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 0,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 2,
+     "cash": 0,
+     "col": 0,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 3,
+     "loan": null,
+     "lost": 0,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 2,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 2000,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 5,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 2,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "factory"
+    }
+   ],
+   "citizens": [
+    {
+     "cash": 2900,
+     "commute": 2,
+     "happiness": 38,
+     "hired_day": 1,
+     "home": 1,
+     "hunger": 100,
+     "id": 1,
+     "job": 2,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 2090,
+     "commute": 2,
+     "happiness": 38,
+     "hired_day": 1,
+     "home": 1,
+     "hunger": 100,
+     "id": 2,
+     "job": 2,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 2990,
+     "commute": 2,
+     "happiness": 38,
+     "hired_day": 1,
+     "home": 1,
+     "hunger": 100,
+     "id": 3,
+     "job": 3,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    }
+   ],
+   "cols": 5,
+   "day": 3,
+   "homes": [
+    {
+     "col": 2,
+     "id": 1,
+     "row": 0
+    },
+    {
+     "col": 2,
+     "id": 4,
+     "row": 2
+    }
+   ],
+   "next_building_id": 6,
+   "next_citizen_id": 4,
+   "outside": {
+    "cash": -60200
+   },
+   "roads": [
+    {
+     "col": 0,
+     "condition": 997,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 997,
+     "row": 1
+    },
+    {
+     "col": 2,
+     "condition": 991,
+     "row": 1
+    },
+    {
+     "col": 3,
+     "condition": 994,
+     "row": 1
+    },
+    {
+     "col": 4,
+     "condition": 994,
+     "row": 1
+    }
+   ],
+   "rows": 3,
+   "seed": 0,
+   "tiles": [
+    "P.H.S",
+    "#####",
+    "S.H.F"
+   ],
+   "treasury": {
+    "cash": 220
+   }
+  }
+ },
+ "R14-h1": {
+  "ledger:income_tax": [
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   }
+  ],
+  "treasury": {
+   "cash": 300
+  }
+ },
+ "R14-h2": {
+  "ledger:income_tax": [
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 99,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   }
+  ],
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   }
+  ]
+ },
+ "R14-h3": {
+  "ledger:income_tax": [
+   {
+    "amount": 1,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   }
+  ],
+  "ledger:wage": [
+   {
+    "amount": 14,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   }
+  ]
+ },
+ "R14-h4": {
+  "ledger": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 180,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 20,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 18083,
+    "day": 1,
+    "from": "outside",
+    "reason": "arrival",
+    "to": "c3"
+   }
+  ]
+ },
+ "R15-h1": {
+  "b2.price": 1000,
+  "ledger:food": [
+   {
+    "amount": 950,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b2"
+   }
+  ],
+  "ledger:sales_tax": [
+   {
+    "amount": 50,
+    "day": 1,
+    "from": "c1",
+    "reason": "sales_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R15-h2": {
+  "b2.price": 700,
+  "ledger:food": [
+   {
+    "amount": 665,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b2"
+   }
+  ],
+  "ledger:sales_tax": [
+   {
+    "amount": 35,
+    "day": 1,
+    "from": "c1",
+    "reason": "sales_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R15-h3": {
+  "b2.price": 735,
+  "ledger:food": [
+   {
+    "amount": 699,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b2"
+   }
+  ],
+  "ledger:sales_tax": [
+   {
+    "amount": 36,
+    "day": 1,
+    "from": "c1",
+    "reason": "sales_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R15-h4": {
+  "b2.price": 1000,
+  "ledger:food": [
+   {
+    "amount": 950,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b2"
+   }
+  ],
+  "ledger:sales_tax": [
+   {
+    "amount": 50,
+    "day": 1,
+    "from": "c1",
+    "reason": "sales_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R16-h1": {
+  "ledger": [
+   {
+    "amount": 9,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 16906,
+    "day": 1,
+    "from": "outside",
+    "reason": "arrival",
+    "to": "c2"
+   }
+  ]
+ },
+ "R16-h2": {
+  "all_ledger": [
+   {
+    "amount": 1,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "bank"
+   },
+   {
+    "amount": 7,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c2"
+   }
+  ]
+ },
+ "R16-h3": {
+  "b2.stock": 0,
+  "ledger:wholesale": []
+ },
+ "R16-h4": {
+  "events:departed": [
+   {
+    "amount": 0,
+    "building": null,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "departed"
+   }
+  ],
+  "ledger:departure": []
+ },
+ "R17-h1": {
+  "events:wages_short": [
+   {
+    "amount": 500,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 4,
+    "row": null,
+    "type": "wages_short"
+   }
+  ],
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 4,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 900,
+    "day": 4,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 450,
+    "day": 4,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   }
+  ]
+ },
+ "R17-h2": {
+  "events:wages_short": [
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   }
+  ],
+  "ledger:wage": []
+ },
+ "R17-h3": {
+  "events:wages_short": [
+   {
+    "amount": 500,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   }
+  ],
+  "ledger:wage": [
+   {
+    "amount": 450,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   }
+  ]
+ },
+ "R17-h4": {
+  "events:wages_short": [
+   {
+    "amount": 300,
+    "building": 2,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 700,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   }
+  ]
+ },
+ "R18-h1": {
+  "b1.price": 900,
+  "b2.price": 945,
+  "b3.price": 900,
+  "b4.price": 855
+ },
+ "R18-h2": {
+  "b1.price": 1000
+ },
+ "R18-h3": {
+  "b1.price": 700
+ },
+ "R18-h4": {
+  "b2.price": 945,
+  "b2.stock": 78
+ },
+ "R19-h1": {
+  "b1.lost": 1,
+  "b1.stock": 0,
+  "b2.lost": 2,
+  "b2.stock": 49,
+  "b3.lost": 4,
+  "b3.stock": 196,
+  "b4.stock": 48
+ },
+ "R19-h2": {
+  "b3.lost": 1,
+  "b3.sold": 2,
+  "b3.stock": 0
+ },
+ "R19-h3": {
+  "b1.lost": 6,
+  "b1.stock": 94
+ },
+ "R2-h1": {
+  "ledger": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R2-h2": {
+  "ledger": [
+   {
+    "amount": 9000,
+    "day": 1,
+    "from": "b3",
+    "reason": "wholesale",
+    "to": "b4"
+   },
+   {
+    "amount": 898,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b3"
+   },
+   {
+    "amount": 47,
+    "day": 1,
+    "from": "c1",
+    "reason": "sales_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 898,
+    "day": 1,
+    "from": "c2",
+    "reason": "food",
+    "to": "b3"
+   },
+   {
+    "amount": 47,
+    "day": 1,
+    "from": "c2",
+    "reason": "sales_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 717,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 79,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 18083,
+    "day": 1,
+    "from": "outside",
+    "reason": "arrival",
+    "to": "c3"
+   }
+  ]
+ },
+ "R2-h3": {
+  "all_ledger": [
+   {
+    "amount": 3000,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "treasury"
+   },
+   {
+    "amount": 4000,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b2"
+   },
+   {
+    "amount": 4000,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b3"
+   },
+   {
+    "amount": 6000,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "b5"
+   },
+   {
+    "amount": 1500,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c1"
+   },
+   {
+    "amount": 1500,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c2"
+   },
+   {
+    "amount": 1500,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c3"
+   },
+   {
+    "amount": 900,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c4"
+   },
+   {
+    "amount": 900,
+    "day": 0,
+    "from": "outside",
+    "reason": "opening",
+    "to": "c5"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c4"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b5",
+    "reason": "wage",
+    "to": "c5"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b5",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c4"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b5",
+    "reason": "wage",
+    "to": "c5"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b5",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 3,
+    "from": "b5",
+    "reason": "wage",
+    "to": "c5"
+   },
+   {
+    "amount": 100,
+    "day": 3,
+    "from": "b5",
+    "reason": "income_tax",
+    "to": "treasury"
+   }
+  ],
+  "ledger": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c4"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b5",
+    "reason": "wage",
+    "to": "c5"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b5",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c4"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b5",
+    "reason": "wage",
+    "to": "c5"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b5",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 3,
+    "from": "b5",
+    "reason": "wage",
+    "to": "c5"
+   },
+   {
+    "amount": 100,
+    "day": 3,
+    "from": "b5",
+    "reason": "income_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R20-h1": {
+  "ledger:profit_tax": [
+   {
+    "amount": 5000,
+    "day": 1,
+    "from": "b2",
+    "reason": "profit_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 20000,
+    "day": 1,
+    "from": "b3",
+    "reason": "profit_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R20-h2": {
+  "b3.cash": 60000,
+  "ledger:profit_tax": [
+   {
+    "amount": 500,
+    "day": 1,
+    "from": "b3",
+    "reason": "profit_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R20-h3": {
+  "ledger:profit_tax": [
+   {
+    "amount": 1,
+    "day": 1,
+    "from": "b3",
+    "reason": "profit_tax",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R21-h1": {
+  "ledger:benefit": [
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c1"
+   },
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c2"
+   },
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c3"
+   }
+  ],
+  "treasury": {
+   "cash": 0
+  }
+ },
+ "R21-h2": {
+  "ledger:benefit": [
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c2"
+   }
+  ]
+ },
+ "R21-h3": {
+  "c9.job": null,
+  "ledger:benefit": [
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c9"
+   }
+  ]
+ },
+ "R21-h4": {
+  "ledger:benefit": [
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c1"
+   },
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c2"
+   }
+  ]
+ },
+ "R22-h1": {
+  "c1.home": null,
+  "c1.missed_rent": 0,
+  "events:evicted": [
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 1,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "evicted"
+   }
+  ],
+  "events:rent_missed": [
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 1,
+    "col": null,
+    "day": 7,
+    "row": null,
+    "type": "rent_missed"
+   },
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 1,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "rent_missed"
+   }
+  ]
+ },
+ "R22-h2": {
+  "c1": {
+   "cash": 0,
+   "commute": 0,
+   "happiness": 20,
+   "hired_day": null,
+   "home": null,
+   "hunger": 20,
+   "id": 1,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  }
+ },
+ "R22-h3": {
+  "c1.missed_rent": 0,
+  "c2.home": null,
+  "events": [
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "rent_missed"
+   },
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "evicted"
+   }
+  ],
+  "ledger:rent": [
+   {
+    "amount": 1400,
+    "day": 14,
+    "from": "c1",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R22-h4": {
+  "events": [
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 1,
+    "col": null,
+    "day": 28,
+    "row": null,
+    "type": "rent_missed"
+   },
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 28,
+    "row": null,
+    "type": "rent_missed"
+   },
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 28,
+    "row": null,
+    "type": "evicted"
+   }
+  ],
+  "ledger:rent": [
+   {
+    "amount": 1400,
+    "day": 28,
+    "from": "c3",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R23-h1": {
+  "c3.job": 3,
+  "c4.job": 3
+ },
+ "R23-h2": {
+  "c9": {
+   "cash": 13362,
+   "commute": null,
+   "happiness": 80,
+   "hired_day": null,
+   "home": 3,
+   "hunger": 0,
+   "id": 9,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "events:arrived": [
+   {
+    "amount": 13362,
+    "building": 3,
+    "citizen": 9,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ]
+ },
+ "R23-h3": {
+  "c3.job": 3,
+  "c4.job": 3,
+  "c5.job": 3,
+  "c6.job": 2,
+  "c7.job": 2
+ },
+ "R23-h4": {
+  "c5": {
+   "cash": 12203,
+   "commute": null,
+   "happiness": 80,
+   "hired_day": null,
+   "home": 1,
+   "hunger": 0,
+   "id": 5,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "events:arrived": [
+   {
+    "amount": 12203,
+    "building": 1,
+    "citizen": 5,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ]
+ },
+ "R24-h1": {
+  "c1.commute": 23,
+  "c1.happiness": 50
+ },
+ "R24-h2": {
+  "c1.happiness": 80,
+  "c2.happiness": 70
+ },
+ "R24-h3": {
+  "c1.happiness": 0,
+  "c1.unhappy_days": 3
+ },
+ "R24-h4": {
+  "c1.happiness": 20,
+  "c1.unhappy_days": 0,
+  "c2.happiness": 19,
+  "c2.unhappy_days": 4
+ },
+ "R24-h5": {
+  "c1.happiness": 70,
+  "c2.happiness": 68
+ },
+ "R25-h1": {
+  "hash": "8e1348f059085109d62f0a1366aad7e549f06e5507a4e601bf000924a1cec391",
+  "twice_same": true
+ },
+ "R25-h2": {
+  "hash": "771fc0be2bbb22e020928806bfd037b88e4e8279b93fa2c304a8383f62253f81",
+  "twice_same": true
+ },
+ "R25-h3": {
+  "hash": "634e788d3b02e49d2b5f8866c61e37429598899d0da062b7bdb880f3e2878c21",
+  "twice_same": true
+ },
+ "R26-h1": {
+  "roads": [
+   {
+    "col": 0,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 5,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 6,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 7,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 8,
+    "condition": 999,
+    "row": 1
+   }
+  ]
+ },
+ "R26-h2": {
+  "events:road_closed": [
+   {
+    "amount": null,
+    "building": null,
+    "citizen": null,
+    "col": 1,
+    "day": 1,
+    "row": 1,
+    "type": "road_closed"
+   }
+  ],
+  "roads": [
+   {
+    "col": 1,
+    "condition": 997,
+    "row": 0
+   },
+   {
+    "col": 3,
+    "condition": 997,
+    "row": 0
+   },
+   {
+    "col": 0,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 0,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 997,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 997,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 2
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 2
+   }
+  ]
+ },
+ "R26-h3": {
+  "events:road_closed": [],
+  "roads": [
+   {
+    "col": 1,
+    "condition": 999,
+    "row": 0
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 0
+   },
+   {
+    "col": 0,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 0,
+    "row": 2
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 2
+   }
+  ]
+ },
+ "R26-h4": {
+  "events:road_closed": [
+   {
+    "amount": null,
+    "building": null,
+    "citizen": null,
+    "col": 1,
+    "day": 1,
+    "row": 1,
+    "type": "road_closed"
+   },
+   {
+    "amount": null,
+    "building": null,
+    "citizen": null,
+    "col": 4,
+    "day": 1,
+    "row": 1,
+    "type": "road_closed"
+   },
+   {
+    "amount": null,
+    "building": null,
+    "citizen": null,
+    "col": 6,
+    "day": 1,
+    "row": 1,
+    "type": "road_closed"
+   }
+  ],
+  "roads": [
+   {
+    "col": 0,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 0,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 0,
+    "row": 1
+   },
+   {
+    "col": 5,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 6,
+    "condition": 0,
+    "row": 1
+   },
+   {
+    "col": 7,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 8,
+    "condition": 1000,
+    "row": 1
+   }
+  ]
+ },
+ "R27-h1": {
+  "c1.commute": null,
+  "ledger:wage": []
+ },
+ "R27-h2": {
+  "c1.hunger": 80,
+  "ledger:food": []
+ },
+ "R27-h3": {
+  "c1.commute": 2,
+  "events:road_closed": [
+   {
+    "amount": null,
+    "building": null,
+    "citizen": null,
+    "col": 1,
+    "day": 1,
+    "row": 0,
+    "type": "road_closed"
+   }
+  ]
+ },
+ "R27-h4": {
+  "ledger:wholesale": []
+ },
+ "R28-h1": {
+  "events:road_repaired": [
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 3,
+    "day": 1,
+    "row": 0,
+    "type": "road_repaired"
+   }
+  ],
+  "roads": [
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 0
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 0
+   },
+   {
+    "col": 0,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 100,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 2
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 2
+   }
+  ]
+ },
+ "R28-h2": {
+  "c1.commute": 4,
+  "ledger:road_repair": [
+   {
+    "amount": 5000,
+    "day": 1,
+    "from": "treasury",
+    "reason": "road_repair",
+    "to": "outside"
+   }
+  ],
+  "roads": [
+   {
+    "col": 1,
+    "condition": 998,
+    "row": 0
+   },
+   {
+    "col": 2,
+    "condition": 998,
+    "row": 0
+   },
+   {
+    "col": 0,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 0,
+    "condition": 999,
+    "row": 2
+   },
+   {
+    "col": 1,
+    "condition": 997,
+    "row": 2
+   },
+   {
+    "col": 2,
+    "condition": 998,
+    "row": 2
+   }
+  ]
+ },
+ "R28-h3": {
+  "events:road_repaired": [
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 0,
+    "day": 1,
+    "row": 1,
+    "type": "road_repaired"
+   },
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 1,
+    "day": 2,
+    "row": 1,
+    "type": "road_repaired"
+   }
+  ]
+ },
+ "R28-h4": {
+  "events:road_repaired": [
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 4,
+    "day": 1,
+    "row": 1,
+    "type": "road_repaired"
+   }
+  ]
+ },
+ "R29-h1": {
+  "b3.fire_until": 5,
+  "events:fire_started": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "fire_started"
+   }
+  ],
+  "ledger:wholesale": []
+ },
+ "R29-h2": {
+  "b2.fire_until": 5,
+  "c1.commute": null,
+  "c1.job": 2,
+  "ledger:wage": []
+ },
+ "R29-h3": {
+  "events:fire_ended": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 6,
+    "row": null,
+    "type": "fire_ended"
+   }
+  ],
+  "events:fire_started": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "fire_started"
+   }
+  ]
+ },
+ "R29-h4": {
+  "b3.cash": 3960,
+  "ledger:loan_principal": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   }
+  ]
+ },
+ "R29-h5": {
+  "ledger:food": [
+   {
+    "amount": 855,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b3"
+   }
+  ]
+ },
+ "R3-h1": {
+  "c1.commute": 4,
+  "c1.job": 2
+ },
+ "R3-h2": {
+  "c1.commute": 1,
+  "c1.job": 3
+ },
+ "R3-h3": {
+  "c1.hunger": 80,
+  "c1.job": null,
+  "c2.job": 2,
+  "ledger:food": []
+ },
+ "R3-h4": {
+  "c1.commute": 6,
+  "roads": [
+   {
+    "col": 0,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 5,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 6,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 7,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 8,
+    "condition": 1000,
+    "row": 1
+   }
+  ]
+ },
+ "R30-h1": {
+  "b2.revenue": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "b3.revenue": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   9000
+  ]
+ },
+ "R30-h2": {
+  "b3.revenue": [
+   855,
+   1710,
+   1710,
+   0,
+   1710,
+   2565,
+   855
+  ]
+ },
+ "R30-h3": {
+  "b2.revenue": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "b3.revenue": [
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9
+  ]
+ },
+ "R30-h4": {
+  "b3.revenue": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ledger:loan": [
+   {
+    "amount": 1500,
+    "day": 1,
+    "from": "bank",
+    "reason": "loan",
+    "to": "b3"
+   }
+  ]
+ },
+ "R31-h1": {
+  "b3.loan": {
+   "installment": 625,
+   "missed": 0,
+   "next_due": 8,
+   "outstanding": 2500,
+   "principal": 2500
+  },
+  "ledger:loan": [
+   {
+    "amount": 2500,
+    "day": 1,
+    "from": "bank",
+    "reason": "loan",
+    "to": "b3"
+   }
+  ]
+ },
+ "R31-h2": {
+  "ledger:loan": []
+ },
+ "R31-h3": {
+  "events:loan_issued": [
+   {
+    "amount": 2100,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_issued"
+   }
+  ],
+  "ledger:loan": [
+   {
+    "amount": 2100,
+    "day": 1,
+    "from": "bank",
+    "reason": "loan",
+    "to": "b3"
+   }
+  ]
+ },
+ "R31-h4": {
+  "b3.loan": {
+   "installment": 750,
+   "missed": 0,
+   "next_due": 8,
+   "outstanding": 3000,
+   "principal": 3000
+  },
+  "events": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_repaid"
+   },
+   {
+    "amount": 3000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_issued"
+   },
+   {
+    "amount": 16906,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ],
+  "ledger:loan": [
+   {
+    "amount": 3000,
+    "day": 1,
+    "from": "bank",
+    "reason": "loan",
+    "to": "b3"
+   }
+  ]
+ },
+ "R31-h5": {
+  "b3.loan": {
+   "installment": 751,
+   "missed": 0,
+   "next_due": 8,
+   "outstanding": 3003,
+   "principal": 3003
+  }
+ },
+ "R32-h1": {
+  "b3.loan": null,
+  "events:loan_repaid": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_repaid"
+   }
+  ],
+  "ledger": [
+   {
+    "amount": 99,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   }
+  ]
+ },
+ "R32-h2": {
+  "b3.loan": {
+   "installment": 1000,
+   "missed": 0,
+   "next_due": 2,
+   "outstanding": 4000,
+   "principal": 4000
+  },
+  "ledger": []
+ },
+ "R32-h3": {
+  "b3.cash": 0,
+  "ledger:loan_interest": [
+   {
+    "amount": 40,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_interest",
+    "to": "bank"
+   }
+  ],
+  "ledger:loan_principal": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   }
+  ]
+ },
+ "R32-h4": {
+  "b3.loan": {
+   "installment": 1000,
+   "missed": 0,
+   "next_due": 22,
+   "outstanding": 1000,
+   "principal": 4000
+  },
+  "ledger:loan_interest": [
+   {
+    "amount": 40,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_interest",
+    "to": "bank"
+   },
+   {
+    "amount": 30,
+    "day": 8,
+    "from": "b3",
+    "reason": "loan_interest",
+    "to": "bank"
+   },
+   {
+    "amount": 20,
+    "day": 15,
+    "from": "b3",
+    "reason": "loan_interest",
+    "to": "bank"
+   }
+  ],
+  "ledger:loan_principal": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   },
+   {
+    "amount": 1000,
+    "day": 8,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   },
+   {
+    "amount": 1000,
+    "day": 15,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   }
+  ]
+ },
+ "R33-h1": {
+  "b3.loan": {
+   "installment": 1000,
+   "missed": 1,
+   "next_due": 8,
+   "outstanding": 3000,
+   "principal": 4000
+  },
+  "ledger": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_principal",
+    "to": "bank"
+   },
+   {
+    "amount": 40,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_interest",
+    "to": "bank"
+   }
+  ]
+ },
+ "R33-h2": {
+  "b3.credit": "defaulted",
+  "events:loan_default": [
+   {
+    "amount": 3000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_default"
+   }
+  ],
+  "ledger:loan_seizure": []
+ },
+ "R33-h3": {
+  "b3.cash": 5,
+  "events:loan_default": [
+   {
+    "amount": 0,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_default"
+   }
+  ],
+  "ledger:loan_seizure": [
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "b3",
+    "reason": "loan_seizure",
+    "to": "bank"
+   }
+  ]
+ },
+ "R33-h4": {
+  "b3.credit": "defaulted",
+  "b3.loan": null,
+  "ledger:loan": []
+ },
+ "R33-h5": {
+  "b3.loan": null,
+  "events:loan_payment_missed": [
+   {
+    "amount": 1040,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "loan_payment_missed"
+   },
+   {
+    "amount": 1040,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 8,
+    "row": null,
+    "type": "loan_payment_missed"
+   }
+  ]
+ },
+ "R34-h1": {
+  "bank": {
+   "cash": 16340,
+   "receivable": 17700
+  }
+ },
+ "R34-h2": {
+  "bank": {
+   "cash": 1050,
+   "receivable": 0
+  }
+ },
+ "R34-h3": {
+  "b2.loan": {
+   "installment": 2100,
+   "missed": 1,
+   "next_due": 15,
+   "outstanding": 8400,
+   "principal": 8400
+  },
+  "b3.loan": {
+   "installment": 1575,
+   "missed": 1,
+   "next_due": 15,
+   "outstanding": 6300,
+   "principal": 6300
+  },
+  "bank": {
+   "cash": 25300,
+   "receivable": 14700
+  }
+ },
+ "R35-h1": {
+  "b3.status": "bankrupt",
+  "events:bankrupt": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "bankrupt"
+   }
+  ]
+ },
+ "R35-h2": {
+  "b2.broke_days": 14,
+  "b2.status": "bankrupt",
+  "b3.broke_days": 1
+ },
+ "R35-h3": {
+  "events:bankrupt": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 4,
+    "row": null,
+    "type": "bankrupt"
+   }
+  ]
+ },
+ "R35-h4": {
+  "b3.status": "bankrupt",
+  "ledger:wage": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c1"
+   }
+  ]
+ },
+ "R36-h1": {
+  "b1.stock": 0,
+  "b3.stock": 4,
+  "b4.lost": 26,
+  "ledger:liquidation_sale": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b3",
+    "reason": "liquidation_sale",
+    "to": "b4"
+   }
+  ]
+ },
+ "R36-h2": {
+  "b1.stock": 4,
+  "b4.lost": 26,
+  "ledger:liquidation_sale": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b1",
+    "reason": "liquidation_sale",
+    "to": "b4"
+   }
+  ]
+ },
+ "R36-h3": {
+  "b2": {
+   "bought": 0,
+   "broke_days": 14,
+   "cash": 0,
+   "col": 2,
+   "credit": "good",
+   "fire_until": 0,
+   "id": 2,
+   "loan": null,
+   "lost": 30,
+   "price": null,
+   "produced": 30,
+   "revenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "row": 0,
+   "sold": 0,
+   "status": "bankrupt",
+   "stock": 0,
+   "type": "factory"
+  },
+  "tiles": [
+   "H#."
+  ]
+ },
+ "R36-h4": {
+  "c1.job": null,
+  "c2.job": null,
+  "events": [
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "bankrupt"
+   },
+   {
+    "amount": 18083,
+    "building": 1,
+    "citizen": 3,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ],
+  "ledger:liquidation": [],
+  "tiles": [
+   "H#S#.",
+   "#####",
+   "H#.#H"
+  ]
+ },
+ "R36-h5": {
+  "b1": {
+   "bought": 10,
+   "broke_days": 14,
+   "cash": 0,
+   "col": 0,
+   "credit": "good",
+   "fire_until": 0,
+   "id": 1,
+   "loan": null,
+   "lost": 2,
+   "price": 945,
+   "produced": 0,
+   "revenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "row": 0,
+   "sold": 8,
+   "status": "bankrupt",
+   "stock": 0,
+   "type": "shop"
+  },
+  "b2.stock": 6,
+  "ledger:liquidation": [
+   {
+    "amount": 2000,
+    "day": 1,
+    "from": "b1",
+    "reason": "liquidation",
+    "to": "treasury"
+   }
+  ],
+  "ledger:liquidation_sale": [
+   {
+    "amount": 2000,
+    "day": 1,
+    "from": "b2",
+    "reason": "liquidation_sale",
+    "to": "b1"
+   }
+  ]
+ },
+ "R37-h1": {
+  "c1": {
+   "cash": 0,
+   "commute": 23,
+   "happiness": 10,
+   "hired_day": null,
+   "home": null,
+   "hunger": 100,
+   "id": 1,
+   "job": null,
+   "missed_rent": 0,
+   "status": "departed",
+   "unhappy_days": 7
+  },
+  "events:departed": [
+   {
+    "amount": 100,
+    "building": null,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "departed"
+   }
+  ]
+ },
+ "R37-h2": {
+  "events:departed": [
+   {
+    "amount": 300,
+    "building": null,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "departed"
+   },
+   {
+    "amount": 0,
+    "building": null,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "departed"
+   }
+  ],
+  "ledger:departure": [
+   {
+    "amount": 300,
+    "day": 1,
+    "from": "c1",
+    "reason": "departure",
+    "to": "outside"
+   }
+  ]
+ },
+ "R37-h3": {
+  "c1": {
+   "cash": 0,
+   "commute": null,
+   "happiness": 0,
+   "hired_day": null,
+   "home": null,
+   "hunger": 100,
+   "id": 1,
+   "job": null,
+   "missed_rent": 0,
+   "status": "departed",
+   "unhappy_days": 7
+  }
+ },
+ "R37-h4": {
+  "events:departed": [
+   {
+    "amount": 300,
+    "building": null,
+    "citizen": 1,
+    "col": null,
+    "day": 7,
+    "row": null,
+    "type": "departed"
+   }
+  ]
+ },
+ "R38-h1": {
+  "c3": {
+   "cash": 18083,
+   "commute": null,
+   "happiness": 80,
+   "hired_day": null,
+   "home": 1,
+   "hunger": 0,
+   "id": 3,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "events:arrived": [
+   {
+    "amount": 18083,
+    "building": 1,
+    "citizen": 3,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ],
+  "ledger:arrival": [
+   {
+    "amount": 18083,
+    "day": 1,
+    "from": "outside",
+    "reason": "arrival",
+    "to": "c3"
+   }
+  ]
+ },
+ "R38-h2": {
+  "events:arrived": []
+ },
+ "R38-h3": {
+  "events:arrived": []
+ },
+ "R38-h4": {
+  "c10": {
+   "cash": 18506,
+   "commute": null,
+   "happiness": 80,
+   "hired_day": null,
+   "home": 1,
+   "hunger": 0,
+   "id": 10,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "ledger:arrival": [
+   {
+    "amount": 18506,
+    "day": 1,
+    "from": "outside",
+    "reason": "arrival",
+    "to": "c10"
+   }
+  ],
+  "next_ids": [
+   3,
+   11
+  ]
+ },
+ "R38-h5": {
+  "events:arrived": [
+   {
+    "amount": 16906,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "arrived"
+   }
+  ]
+ },
+ "R39-h1": {
+  "events:home_built": [
+   {
+    "amount": 50000,
+    "building": 2,
+    "citizen": null,
+    "col": 2,
+    "day": 1,
+    "row": 1,
+    "type": "home_built"
+   }
+  ],
+  "homes": [
+   {
+    "col": 1,
+    "id": 1,
+    "row": 0
+   },
+   {
+    "col": 2,
+    "id": 2,
+    "row": 1
+   }
+  ],
+  "next_ids": [
+   3,
+   6
+  ],
+  "tiles": [
+   ".H#",
+   "..H"
+  ]
+ },
+ "R39-h2": {
+  "ledger:build_home": [],
+  "treasury": {
+   "cash": 56800
+  }
+ },
+ "R39-h3": {
+  "ledger:build_home": [],
+  "treasury": {
+   "cash": 49999
+  }
+ },
+ "R39-h4": {
+  "c5": {
+   "cash": 13003,
+   "commute": null,
+   "happiness": 70,
+   "hired_day": null,
+   "home": 2,
+   "hunger": 20,
+   "id": 5,
+   "job": null,
+   "missed_rent": 0,
+   "status": "active",
+   "unhappy_days": 0
+  },
+  "homes": [
+   {
+    "col": 0,
+    "id": 1,
+    "row": 0
+   },
+   {
+    "col": 2,
+    "id": 2,
+    "row": 0
+   }
+  ],
+  "next_ids": [
+   3,
+   6
+  ]
+ },
+ "R39-h5": {
+  "ledger:build_home": []
+ },
+ "R39-h6": {
+  "homes": [
+   {
+    "col": 0,
+    "id": 1,
+    "row": 0
+   },
+   {
+    "col": 1,
+    "id": 2,
+    "row": 0
+   },
+   {
+    "col": 2,
+    "id": 3,
+    "row": 0
+   },
+   {
+    "col": 3,
+    "id": 4,
+    "row": 0
+   },
+   {
+    "col": 4,
+    "id": 5,
+    "row": 0
+   },
+   {
+    "col": 0,
+    "id": 6,
+    "row": 2
+   }
+  ],
+  "ledger:build_home": [
+   {
+    "amount": 50000,
+    "day": 1,
+    "from": "treasury",
+    "reason": "build_home",
+    "to": "outside"
+   }
+  ]
+ },
+ "R4-h1": {
+  "c1.hunger": 20,
+  "c2.hunger": 100,
+  "c3.hunger": 100
+ },
+ "R4-h2": {
+  "c1.hunger": 60,
+  "c2.hunger": 90
+ },
+ "R4-h3": {
+  "c1.hunger": 10,
+  "c2.hunger": 30
+ },
+ "R4-h4": {
+  "c1.hunger": 15,
+  "ledger:food": [
+   {
+    "amount": 855,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b3"
+   }
+  ]
+ },
+ "R40-h1": {
+  "events": [
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 1,
+    "day": 1,
+    "row": 0,
+    "type": "road_repaired"
+   },
+   {
+    "amount": 50000,
+    "building": 2,
+    "citizen": null,
+    "col": 2,
+    "day": 1,
+    "row": 0,
+    "type": "home_built"
+   }
+  ]
+ },
+ "R40-h2": {
+  "events": [
+   {
+    "amount": 5000,
+    "building": null,
+    "citizen": null,
+    "col": 1,
+    "day": 1,
+    "row": 0,
+    "type": "road_repaired"
+   }
+  ],
+  "treasury": {
+   "cash": 49999
+  }
+ },
+ "R40-h3": {
+  "ledger": [
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c1"
+   },
+   {
+    "amount": 800,
+    "day": 1,
+    "from": "treasury",
+    "reason": "benefit",
+    "to": "c2"
+   },
+   {
+    "amount": 18083,
+    "day": 1,
+    "from": "outside",
+    "reason": "arrival",
+    "to": "c3"
+   }
+  ]
+ },
+ "R41-h1": {
+  "hash": "007e1fab744282338638caa640a2ada32519f55574998f4ada1c039742898b50",
+  "save_is_hash": true
+ },
+ "R41-h2": {
+  "hash": "bf232408fbfe6b0c7b7241693153c6fcfca0938a127d3390a76aae7d71d694c0",
+  "save_is_hash": true
+ },
+ "R41-h3": {
+  "hash": "ee5465c22311718feeb627f93b1a67ca7efd13d769456136baecec4ad6fef025",
+  "save_is_hash": true
+ },
+ "R41-h4": {
+  "save_is_hash": true,
+  "state": {
+   "bank": {
+    "cash": 0,
+    "receivable": 0
+   },
+   "businesses": [
+    {
+     "bought": 0,
+     "broke_days": 14,
+     "cash": 0,
+     "col": 2,
+     "credit": "good",
+     "fire_until": 9,
+     "id": 2,
+     "loan": null,
+     "lost": 0,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 0,
+     "sold": 0,
+     "status": "bankrupt",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 12,
+     "cash": 0,
+     "col": 4,
+     "credit": "defaulted",
+     "fire_until": 0,
+     "id": 3,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 78,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 0,
+     "sold": 0,
+     "status": "active",
+     "stock": 78,
+     "type": "factory"
+    }
+   ],
+   "citizens": [
+    {
+     "cash": 1300,
+     "commute": 2,
+     "happiness": 28,
+     "hired_day": 0,
+     "home": 5,
+     "hunger": 100,
+     "id": 1,
+     "job": 3,
+     "missed_rent": 1,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 15906,
+     "commute": 4,
+     "happiness": 26,
+     "hired_day": 2,
+     "home": 1,
+     "hunger": 100,
+     "id": 2,
+     "job": 3,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    }
+   ],
+   "cols": 5,
+   "day": 14,
+   "homes": [
+    {
+     "col": 0,
+     "id": 1,
+     "row": 0
+    },
+    {
+     "col": 0,
+     "id": 4,
+     "row": 2
+    },
+    {
+     "col": 4,
+     "id": 5,
+     "row": 2
+    }
+   ],
+   "next_building_id": 6,
+   "next_citizen_id": 3,
+   "outside": {
+    "cash": -21906
+   },
+   "roads": [
+    {
+     "col": 1,
+     "condition": 987,
+     "row": 0
+    },
+    {
+     "col": 3,
+     "condition": 973,
+     "row": 0
+    },
+    {
+     "col": 0,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 987,
+     "row": 1
+    },
+    {
+     "col": 2,
+     "condition": 987,
+     "row": 1
+    },
+    {
+     "col": 3,
+     "condition": 973,
+     "row": 1
+    },
+    {
+     "col": 4,
+     "condition": 986,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 2
+    },
+    {
+     "col": 3,
+     "condition": 1000,
+     "row": 2
+    }
+   ],
+   "rows": 3,
+   "seed": 0,
+   "tiles": [
+    "H#.#F",
+    "#####",
+    "H#.#H"
+   ],
+   "treasury": {
+    "cash": 4700
+   }
+  }
+ },
+ "R42-h1": {
+  "hash": "866c40796317a7bf91f8e71d50711517de7b6db3197497ec797874862c4955fd",
+  "ledger": [
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c2"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 1,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 1,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b2",
+    "reason": "wage",
+    "to": "c1"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b2",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 2,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 2,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 900,
+    "day": 3,
+    "from": "b3",
+    "reason": "wage",
+    "to": "c3"
+   },
+   {
+    "amount": 100,
+    "day": 3,
+    "from": "b3",
+    "reason": "income_tax",
+    "to": "treasury"
+   },
+   {
+    "amount": 1400,
+    "day": 7,
+    "from": "c1",
+    "reason": "rent",
+    "to": "treasury"
+   },
+   {
+    "amount": 1400,
+    "day": 7,
+    "from": "c2",
+    "reason": "rent",
+    "to": "treasury"
+   },
+   {
+    "amount": 1400,
+    "day": 7,
+    "from": "c3",
+    "reason": "rent",
+    "to": "treasury"
+   }
+  ]
+ },
+ "R42-h2": {
+  "events": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 4,
+    "citizen": 3,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 4,
+    "citizen": 4,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 4,
+    "citizen": 5,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 2,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 8550,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 4,
+    "row": null,
+    "type": "loan_issued"
+   },
+   {
+    "amount": 7500,
+    "building": 4,
+    "citizen": null,
+    "col": null,
+    "day": 4,
+    "row": null,
+    "type": "loan_issued"
+   },
+   {
+    "amount": 1850,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 8,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 673,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 11,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 1050,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 12,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 2450,
+    "building": 4,
+    "citizen": null,
+    "col": null,
+    "day": 12,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 13,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 3000,
+    "building": 4,
+    "citizen": null,
+    "col": null,
+    "day": 13,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 3000,
+    "building": 4,
+    "citizen": null,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 14,
+    "row": null,
+    "type": "rent_missed"
+   },
+   {
+    "amount": 2000,
+    "building": 3,
+    "citizen": null,
+    "col": null,
+    "day": 15,
+    "row": null,
+    "type": "wages_short"
+   },
+   {
+    "amount": 3000,
+    "building": 4,
+    "citizen": null,
+    "col": null,
+    "day": 15,
+    "row": null,
+    "type": "wages_short"
+   }
+  ],
+  "hash": "e6dbeb08c9edc2da0fd3cf633d018e19dc19a9a23b700cc7c394756fb0c417bb"
+ },
+ "R42-h3": {
+  "hash": "726734b21de94efa1bbbe2afcfaa189f5ca899f1d9683f5c5386f5396f1ac1c5",
+  "state": {
+   "bank": {
+    "cash": 0,
+    "receivable": 0
+   },
+   "businesses": [
+    {
+     "bought": 0,
+     "broke_days": 9,
+     "cash": 0,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 2,
+     "loan": null,
+     "lost": 0,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 0,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 0,
+     "cash": 1000,
+     "col": 0,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 3,
+     "loan": null,
+     "lost": 0,
+     "price": 1000,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 2,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "shop"
+    },
+    {
+     "bought": 0,
+     "broke_days": 9,
+     "cash": 0,
+     "col": 4,
+     "credit": "good",
+     "fire_until": 0,
+     "id": 5,
+     "loan": null,
+     "lost": 0,
+     "price": null,
+     "produced": 0,
+     "revenue": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "row": 2,
+     "sold": 0,
+     "status": "active",
+     "stock": 0,
+     "type": "factory"
+    }
+   ],
+   "citizens": [
+    {
+     "cash": 400,
+     "commute": 2,
+     "happiness": 28,
+     "hired_day": 1,
+     "home": 4,
+     "hunger": 100,
+     "id": 1,
+     "job": 2,
+     "missed_rent": 0,
+     "status": "active",
+     "unhappy_days": 0
+    },
+    {
+     "cash": 900,
+     "commute": 2,
+     "happiness": 28,
+     "hired_day": 1,
+     "home": 4,
+     "hunger": 100,
+     "id": 2,
+     "job": 2,
+     "missed_rent": 1,
+     "status": "active",
+     "unhappy_days": 0
+    }
+   ],
+   "cols": 5,
+   "day": 9,
+   "homes": [
+    {
+     "col": 2,
+     "id": 1,
+     "row": 0
+    },
+    {
+     "col": 2,
+     "id": 4,
+     "row": 2
+    }
+   ],
+   "next_building_id": 6,
+   "next_citizen_id": 3,
+   "outside": {
+    "cash": -3800
+   },
+   "roads": [
+    {
+     "col": 0,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 1,
+     "condition": 1000,
+     "row": 1
+    },
+    {
+     "col": 2,
+     "condition": 982,
+     "row": 1
+    },
+    {
+     "col": 3,
+     "condition": 982,
+     "row": 1
+    },
+    {
+     "col": 4,
+     "condition": 982,
+     "row": 1
+    }
+   ],
+   "rows": 3,
+   "seed": 9,
+   "tiles": [
+    "P.H.S",
+    "#####",
+    "S.H.F"
+   ],
+   "treasury": {
+    "cash": 1500
+   }
+  }
+ },
+ "R5-h1": {
+  "c1.job": 1,
+  "c2.job": 1,
+  "c3.job": 3,
+  "events:hired": [
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 1,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 1,
+    "citizen": 2,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   },
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 3,
+    "col": null,
+    "day": 1,
+    "row": null,
+    "type": "hired"
+   }
+  ]
+ },
+ "R5-h2": {
+  "c1.job": 3,
+  "c2.job": 3,
+  "c3.job": 4,
+  "c4.job": 4,
+  "c5.job": 4,
+  "c6.job": 4
+ },
+ "R5-h3": {
+  "c1.hired_day": 2,
+  "c1.job": 4,
+  "c2.hired_day": 5,
+  "c2.job": 3,
+  "events:hired": [
+   {
+    "amount": null,
+    "building": 3,
+    "citizen": 2,
+    "col": null,
+    "day": 5,
+    "row": null,
+    "type": "hired"
+   }
+  ]
+ },
+ "R5-h4": {
+  "c1.job": 2,
+  "c2.job": 2,
+  "c3.job": null
+ },
+ "R6-h1": {
+  "c1.commute": 2,
+  "c2.commute": 2,
+  "c3.commute": 4
+ },
+ "R6-h2": {
+  "c1.commute": null,
+  "c1.job": 2
+ },
+ "R6-h3": {
+  "c1.commute": null
+ },
+ "R6-h4": {
+  "c1.commute": 2,
+  "roads": [
+   {
+    "col": 0,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 5,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 6,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 7,
+    "condition": 999,
+    "row": 1
+   },
+   {
+    "col": 8,
+    "condition": 999,
+    "row": 1
+   }
+  ]
+ },
+ "R7-h1": {
+  "b3.produced": 9,
+  "b3.stock": 9
+ },
+ "R7-h2": {
+  "b3.produced": 0,
+  "c1.commute": null
+ },
+ "R7-h3": {
+  "b3.produced": 200,
+  "b3.stock": 200
+ },
+ "R7-h4": {
+  "b3.produced": 0
+ },
+ "R8-h1": {
+  "b1.stock": 0,
+  "b2.bought": 5,
+  "b3.stock": 50,
+  "ledger:wholesale": [
+   {
+    "amount": 2500,
+    "day": 1,
+    "from": "b2",
+    "reason": "wholesale",
+    "to": "b1"
+   }
+  ]
+ },
+ "R8-h2": {
+  "b2.stock": 1,
+  "b3.sold": 2,
+  "ledger:wholesale": [
+   {
+    "amount": 1000,
+    "day": 1,
+    "from": "b2",
+    "reason": "wholesale",
+    "to": "b3"
+   }
+  ]
+ },
+ "R8-h3": {
+  "b2.stock": 0,
+  "ledger:wholesale": []
+ },
+ "R8-h4": {
+  "ledger:wholesale": [
+   {
+    "amount": 20000,
+    "day": 1,
+    "from": "b2",
+    "reason": "wholesale",
+    "to": "b3"
+   }
+  ]
+ },
+ "R8-h5": {
+  "b2.bought": 80,
+  "b2.stock": 78,
+  "ledger:wholesale": [
+   {
+    "amount": 27500,
+    "day": 1,
+    "from": "b2",
+    "reason": "wholesale",
+    "to": "b3"
+   }
+  ]
+ },
+ "R9-h1": {
+  "b1.sold": 0,
+  "b3.sold": 1,
+  "c1.hunger": 50,
+  "ledger:food": [
+   {
+    "amount": 855,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b3"
+   }
+  ]
+ },
+ "R9-h2": {
+  "ledger:food": [
+   {
+    "amount": 950,
+    "day": 1,
+    "from": "c1",
+    "reason": "food",
+    "to": "b1"
+   }
+  ]
+ },
+ "R9-h3": {
+  "c1.hunger": 40,
+  "c2.hunger": 11,
+  "ledger:food": [
+   {
+    "amount": 855,
+    "day": 1,
+    "from": "c2",
+    "reason": "food",
+    "to": "b2"
+   }
+  ]
+ },
+ "R9-h4": {
+  "c1.hunger": 50,
+  "roads": [
+   {
+    "col": 0,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 1,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 2,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 3,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 4,
+    "condition": 998,
+    "row": 1
+   },
+   {
+    "col": 5,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 6,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 7,
+    "condition": 1000,
+    "row": 1
+   },
+   {
+    "col": 8,
+    "condition": 1000,
+    "row": 1
+   }
+  ]
+ },
+ "R9-h5": {
+  "c1.hunger": 100,
+  "c2.hunger": 20,
+  "ledger:food": []
+ }
+}

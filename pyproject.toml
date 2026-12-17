@@ -1,0 +1,47 @@
+[project]
+name = "harness-lab"
+version = "0.1.0"
+description = "Experiment: agents build a city-simulation engine from spec/, compared with a reference engine."
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+    "types-pyyaml>=6.0.12.20261122",
+]
+harness = [
+    "langfuse>=5.3.0",
+    "langgraph>=1.2.25",
+    "openai>=3.65.0",
+    "pyyaml>=6.0.4",
+]
+
+[tool.uv]
+default-groups = ["dev", "harness"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.9"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "city"
+module-root = "reference"
+
+[tool.pytest.ini_options]
+testpaths = ["hidden_tests", "visible_tests", "tests"]
+pythonpath = ["reference", "."]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["runs", "spec", "crosscheck"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["reference", "harness"]
+strict = true

@@ -1,0 +1,11 @@
+# Visible tests removed when change request 2 arrives: they check a rule it replaces.
+# Written by `uv run python tools/stage_check.py retire`. Do not edit by hand.
+cr1/test_cr1.py::test_tiny_example_matches_cr1_expected
+test_tier1.py::test_load_numbers_buildings_and_pays_opening_balances
+test_tier1.py::test_state_has_exactly_the_documented_keys
+test_tier3.py::test_last_payment_removes_the_loan
+test_tier3.py::test_liquidation_closes_the_loan_before_the_treasury_gets_the_rest
+test_tier3.py::test_loan_is_three_times_recent_revenue
+test_tier3.py::test_payment_on_the_due_day_principal_then_interest
+test_tier3.py::test_receivable_is_the_sum_of_outstanding
+test_tier3.py::test_second_miss_seizes_cash_and_writes_off_the_rest

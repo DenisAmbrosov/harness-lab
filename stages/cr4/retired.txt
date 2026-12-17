@@ -1,0 +1,5 @@
+# Visible tests removed when change request 4 arrives: they check a rule it replaces.
+# Written by `uv run python tools/stage_check.py retire`. Do not edit by hand.
+cr1/test_cr1.py::test_a_departing_tenant_settles_the_debt_first
+cr3/test_cr3.py::test_tiny_hashes_for_days_0_to_10
+cr3/test_cr3.py::test_tiny_ledger_events_and_state_after_day_10

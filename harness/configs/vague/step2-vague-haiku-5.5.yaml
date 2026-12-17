@@ -1,0 +1,27 @@
+# Vague task, V2 spec first (planner writes SPEC.md): BRIEF.md and the interface in spec_vague/, no rules, no tests.
+# Claude Haiku 5.5, Anthropic first-party endpoint. Prices: harness/MODELS.md
+step: step2_keep_going
+task:
+  mode: vague
+  visible_tests: false
+model:
+  id: anthropic/claude-haiku-5.5
+  provider_order: [anthropic]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 32768  # per reply; output limits in harness/MODELS.md
+caps:
+  max_spend_usd: 3.00
+  max_turns: 400
+  max_wall_minutes: 120
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+planner:
+  max_turns: 30  # model calls to write SPEC.md, inside the run's caps
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs

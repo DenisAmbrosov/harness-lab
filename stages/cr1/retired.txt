@@ -1,0 +1,6 @@
+# Visible tests removed when change request 1 arrives: they check a rule it replaces.
+# Written by `uv run python tools/stage_check.py retire`. Do not edit by hand.
+test_example.py::test_tiny_hashes_for_days_0_to_3
+test_example.py::test_tiny_ledger_events_and_state_after_day_3
+test_tier1.py::test_rent_is_paid_on_day_7
+test_tier2.py::test_second_missed_rent_evicts

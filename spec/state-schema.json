@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "state-schema.json",
+  "title": "City state",
+  "description": "What City.state() returns. Lists are ordered as described; list order is part of the hash. Schemas of a ledger entry and of an event are under $defs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "day", "seed", "rows", "cols", "tiles", "roads", "homes", "businesses", "citizens",
+    "treasury", "bank", "outside", "next_building_id", "next_citizen_id"
+  ],
+  "properties": {
+    "day": {"type": "integer", "minimum": 0, "description": "Current day. 0 right after loading."},
+    "seed": {"type": "integer", "minimum": 0},
+    "rows": {"type": "integer", "minimum": 1},
+    "cols": {"type": "integer", "minimum": 1},
+    "tiles": {
+      "description": "The map as it is now: rows strings of cols characters. A bankrupt business's tile is '.', a built home is 'H'.",
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[.#HSFP]+$"}
+    },
+    "roads": {
+      "description": "Every road tile, in ascending (row, col). A tile with condition 0 is closed.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/road"}
+    },
+    "homes": {
+      "description": "Every home, in ascending id.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/home"}
+    },
+    "businesses": {
+      "description": "Every shop and factory, in ascending id, bankrupt ones included.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/business"}
+    },
+    "citizens": {
+      "description": "Every citizen, in ascending id, departed ones included.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/citizen"}
+    },
+    "treasury": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cash"],
+      "properties": {"cash": {"type": "integer", "minimum": 0}}
+    },
+    "bank": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cash", "receivable"],
+      "properties": {
+        "cash": {"type": "integer", "minimum": 0},
+        "receivable": {"type": "integer", "minimum": 0, "description": "Sum of outstanding over all loan records."}
+      }
+    },
+    "outside": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cash"],
+      "properties": {"cash": {"type": "integer", "maximum": 0}}
+    },
+    "next_building_id": {"type": "integer", "minimum": 1},
+    "next_citizen_id": {"type": "integer", "minimum": 1}
+  },
+  "$defs": {
+    "road": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["row", "col", "condition"],
+      "properties": {
+        "row": {"type": "integer", "minimum": 0},
+        "col": {"type": "integer", "minimum": 0},
+        "condition": {"type": "integer", "minimum": 0, "maximum": 1000}
+      }
+    },
+    "home": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "row", "col"],
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "row": {"type": "integer", "minimum": 0},
+        "col": {"type": "integer", "minimum": 0}
+      }
+    },
+    "business": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "type", "row", "col", "status", "cash", "stock", "price", "fire_until", "broke_days",
+        "credit", "produced", "bought", "sold", "lost", "revenue", "loan"
+      ],
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "type": {"enum": ["shop", "factory"]},
+        "row": {"type": "integer", "minimum": 0},
+        "col": {"type": "integer", "minimum": 0},
+        "status": {"enum": ["active", "bankrupt"]},
+        "cash": {"type": "integer", "minimum": 0},
+        "stock": {"type": "integer", "minimum": 0},
+        "price": {
+          "description": "Shop price of a meal in cents. null for a factory.",
+          "type": ["integer", "null"], "minimum": 700, "maximum": 1000
+        },
+        "fire_until": {"type": "integer", "minimum": 0, "description": "Last day of the latest fire. 0 if there was never a fire."},
+        "broke_days": {"type": "integer", "minimum": 0, "description": "Days in a row that ended with cash 0."},
+        "credit": {"enum": ["good", "defaulted"]},
+        "produced": {"type": "integer", "minimum": 0, "description": "Units made (factories)."},
+        "bought": {"type": "integer", "minimum": 0, "description": "Units bought (shops)."},
+        "sold": {"type": "integer", "minimum": 0, "description": "Units sold, liquidation sale included."},
+        "lost": {"type": "integer", "minimum": 0, "description": "Units spoiled or destroyed."},
+        "revenue": {
+          "description": "Revenue of the last 7 days, oldest first, today last.",
+          "type": "array", "minItems": 7, "maxItems": 7,
+          "items": {"type": "integer", "minimum": 0}
+        },
+        "loan": {
+          "oneOf": [{"type": "null"}, {"$ref": "#/$defs/loan"}]
+        }
+      }
+    },
+    "loan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["principal", "outstanding", "installment", "next_due", "missed"],
+      "properties": {
+        "principal": {"type": "integer", "minimum": 1000},
+        "outstanding": {"type": "integer", "minimum": 1},
+        "installment": {"type": "integer", "minimum": 1},
+        "next_due": {"type": "integer", "minimum": 1, "description": "Day of the next payment."},
+        "missed": {"type": "integer", "minimum": 0, "maximum": 1}
+      }
+    },
+    "citizen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "status", "home", "job", "hired_day", "cash", "hunger", "happiness", "commute",
+        "missed_rent", "unhappy_days"
+      ],
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "status": {"enum": ["active", "departed"]},
+        "home": {"type": ["integer", "null"], "description": "Home id. null when homeless or departed."},
+        "job": {"type": ["integer", "null"], "description": "Business id. null when jobless."},
+        "hired_day": {"type": ["integer", "null"], "description": "Day the current job was taken. null when jobless."},
+        "cash": {"type": "integer", "minimum": 0},
+        "hunger": {"type": "integer", "minimum": 0, "maximum": 100},
+        "happiness": {"type": "integer", "minimum": 0, "maximum": 100},
+        "commute": {"type": ["integer", "null"], "minimum": 0, "description": "Path length walked to work today. null if the citizen was not present at work today."},
+        "missed_rent": {"type": "integer", "minimum": 0, "maximum": 1},
+        "unhappy_days": {"type": "integer", "minimum": 0}
+      }
+    },
+    "ledger_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["day", "from", "to", "amount", "reason"],
+      "properties": {
+        "day": {"type": "integer", "minimum": 0},
+        "from": {"$ref": "#/$defs/account"},
+        "to": {"$ref": "#/$defs/account"},
+        "amount": {"type": "integer", "minimum": 1},
+        "reason": {
+          "enum": [
+            "opening", "loan_principal", "loan_interest", "loan_seizure", "loan", "wholesale", "food",
+            "sales_tax", "wage", "income_tax", "profit_tax", "benefit", "rent", "liquidation_sale",
+            "liquidation", "road_repair", "build_home", "departure", "arrival"
+          ]
+        }
+      }
+    },
+    "account": {
+      "type": "string",
+      "pattern": "^(outside|treasury|bank|c[1-9][0-9]*|b[1-9][0-9]*)$"
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["day", "type", "citizen", "building", "row", "col", "amount"],
+      "properties": {
+        "day": {"type": "integer", "minimum": 1},
+        "type": {
+          "enum": [
+            "fire_ended", "fire_started", "hired", "loan_repaid", "loan_payment_missed", "loan_default",
+            "loan_issued", "wages_short", "rent_missed", "evicted", "bankrupt", "road_closed",
+            "road_repaired", "home_built", "departed", "arrived"
+          ]
+        },
+        "citizen": {"type": ["integer", "null"]},
+        "building": {"type": ["integer", "null"]},
+        "row": {"type": ["integer", "null"]},
+        "col": {"type": ["integer", "null"]},
+        "amount": {"type": ["integer", "null"]}
+      }
+    }
+  }
+}

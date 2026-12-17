@@ -1,0 +1,22 @@
+# RETIRED Dec 6, 2026: a Dec 5 candidate model (harness/MODELS.md), never used in a run.
+# DeepSeek V4.1 Flash (1017), DeepSeek first-party endpoint
+step: step1_naive
+model:
+  id: deepseek/deepseek-v4.1-flash-1017
+  provider_order: [deepseek]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 8192
+caps:
+  max_spend_usd: 3.00
+  max_turns: 200
+  max_wall_minutes: 120
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs

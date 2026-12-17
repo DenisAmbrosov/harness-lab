@@ -1,0 +1,4 @@
+{"treasury_cash": 0, "bank_cash": 400000, "shop_cash": 30000, "factory_cash": 40000,
+ "business_cash": [{"row": 1, "col": 17, "cash": 0}, {"row": 1, "col": 20, "cash": 3000}, {"row": 8, "col": 20, "cash": 1000}],
+ "road_condition": [{"row": 12, "col": 11, "condition": 6}, {"row": 12, "col": 12, "condition": 6}, {"row": 12, "col": 13, "condition": 6}],
+ "default_per_home": 3, "per_home": {"2": 4, "3": 4}, "poor_homes": ["2", "3"]}

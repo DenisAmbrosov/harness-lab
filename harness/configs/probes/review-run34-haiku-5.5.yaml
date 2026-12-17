@@ -1,0 +1,29 @@
+# Review probe: a reviewer with a fresh context checks run 34's city (vague task, naive loop,
+# 10/30 acceptance, declared done) against BRIEF.md. Nothing is built.
+# Claude Haiku 5.5, Anthropic first-party endpoint. Prices: harness/MODELS.md
+step: review
+task:
+  mode: vague
+  visible_tests: false
+  start_from: ~/harness-runs/run34-vague-haiku/workspace
+verifier:
+  max_turns: 40  # the reviewer's model calls
+model:
+  id: anthropic/claude-haiku-5.5
+  provider_order: [anthropic]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 32768  # per reply; output limits in harness/MODELS.md
+caps:
+  max_spend_usd: 1.00  # probe runs: $1 cap to stay inside the budget
+  max_turns: 400
+  max_wall_minutes: 120
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Runs the full check before every commit. Install: ln -sf ../../tools/pre-commit .git/hooks/pre-commit
+# git sets these for the hook (a temporary index for `git commit -- <paths>`). Tests that run git in
+# their own temp repos would inherit them and write into this repo's index, so clear them first.
+unset GIT_INDEX_FILE GIT_DIR GIT_WORK_TREE
+exec make check

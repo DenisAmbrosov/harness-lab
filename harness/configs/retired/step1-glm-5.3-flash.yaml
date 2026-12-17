@@ -1,0 +1,22 @@
+# RETIRED Dec 6, 2026: a Dec 5 candidate model (harness/MODELS.md), never used in a run.
+# GLM 5.3 Flash, Z.AI first-party endpoint (fp8)
+step: step1_naive
+model:
+  id: z-ai/glm-5.3-flash
+  provider_order: [z-ai]
+  allow_fallbacks: false
+  temperature: 0
+  max_tokens: 8192
+caps:
+  max_spend_usd: 3.00
+  max_turns: 200
+  max_wall_minutes: 120
+context:
+  max_tokens: 64000
+  chars_per_token: 4
+shell:
+  timeout_s: 120
+  max_output_chars: 8000
+  python_venv: true
+  sandbox: true
+workspace_root: ~/harness-runs
